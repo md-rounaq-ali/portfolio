@@ -119,7 +119,7 @@
             min-height: 297mm;
             margin: 16px auto;
             background: #ffffff;
-            padding: 6mm 9mm 5mm 9mm;
+            padding: 5.5mm 8.5mm 4.5mm 8.5mm;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             color: #000000;
         }
@@ -134,7 +134,7 @@
             letter-spacing: 0.4px;
             color: #000000;
             margin-bottom: 1.5px;
-            line-height: 1.12;
+            line-height: 1.1;
         }
         .contact-row {
             font-size: 10pt;
@@ -145,7 +145,7 @@
         .sep { margin: 0 4px; color: #000000; }
 
         /* ===== Sections ===== */
-        .section { margin-bottom: 4.5px; }
+        .section { margin-bottom: 5px; }
         .section:last-child { margin-bottom: 0; }
         .section-title {
             font-family: 'Times New Roman', Times, serif;
@@ -157,18 +157,18 @@
             border-bottom: 1px solid #000000;
             padding-bottom: 0.5px;
             margin-bottom: 2.5px;
-            line-height: 1.12;
+            line-height: 1.1;
         }
 
         .summary-text {
             font-size: 10pt;
             color: #000000;
-            line-height: 1.16;
+            line-height: 1.14;
             text-align: justify;
         }
 
         /* ===== Items ===== */
-        .item { margin-bottom: 3px; }
+        .item { margin-bottom: 3.5px; }
         .item:last-child { margin-bottom: 0; }
 
         .row-main {
@@ -176,7 +176,7 @@
             justify-content: space-between;
             align-items: baseline;
             font-size: 10pt;
-            line-height: 1.15;
+            line-height: 1.13;
         }
         .title-bold { font-weight: bold; color: #000000; font-size: 10pt; }
         .meta-right {
@@ -192,40 +192,29 @@
             justify-content: space-between;
             align-items: baseline;
             font-size: 10pt;
-            line-height: 1.14;
-            margin-top: 0.5px;
+            line-height: 1.13;
+            margin-top: 0.8px;
+            margin-bottom: 0.8px;
             color: #000000;
         }
         .sub-italic { font-style: italic; color: #000000; font-size: 10pt; }
-        .tech-line { font-size: 10pt; color: #000000; line-height: 1.14; }
+        .tech-line { font-size: 10pt; color: #000000; line-height: 1.13; }
 
         /* ===== Bullets ===== */
-        ul.bullets {
-            list-style-type: disc;
-            margin-left: 14px;
-            margin-top: 0.5px;
-        }
-        ul.bullets li {
-            font-size: 10pt;
-            color: #000000;
-            line-height: 1.15;
-            margin-bottom: 0.5px;
-        }
-        ul.bullets li:last-child { margin-bottom: 0; }
         strong { font-weight: bold; color: #000000; }
 
         /* ===== Compact Lists ===== */
         .skills-list { display: flex; flex-direction: column; gap: 1px; }
-        .skills-row { font-size: 10pt; color: #000000; line-height: 1.15; }
+        .skills-row { font-size: 10pt; color: #000000; line-height: 1.14; }
         .skill-cat { font-weight: bold; color: #000000; }
 
         .bullet-item {
             font-size: 10pt;
             color: #000000;
-            line-height: 1.15;
-            margin-bottom: 1.5px;
-            padding-left: 12px;
-            text-indent: -12px;
+            line-height: 1.13;
+            margin-bottom: 1px;
+            padding-left: 11px;
+            text-indent: -11px;
         }
         .bullet-item:last-child { margin-bottom: 0; }
         .bullet-item a { color: #000000; text-decoration: underline; }
@@ -233,7 +222,7 @@
         /* ===== Print Styles ===== */
         @page {
             size: A4 portrait;
-            margin: 6mm 9mm 5mm 9mm;
+            margin: 5.5mm 8.5mm 4.5mm 8.5mm;
         }
 
         @media print {
@@ -298,7 +287,7 @@
     <section class="section">
         <h2 class="section-title">Professional Summary</h2>
         <p class="summary-text">
-            Analytical <strong>Computer Science &amp; Engineering</strong> undergraduate (NNRESGI Hyderabad, Expected 2027) skilled in <strong>Flutter, Python, Flask, Node.js, Java, LangChain RAG, REST APIs,</strong> and <strong>OOP</strong>. Engineered <strong>4 production-grade applications</strong> across mobile, web, and AI systems &mdash; including automated claims adjudication cutting review latency by <strong>&gt;99% (14 days to &lt;15s)</strong>. Winner of <strong>1st Prize at HackathonZ 2026</strong> (Malla Reddy Univ.), <strong>6th of 260+ teams at LaunchPadX 2026</strong> (SNIST), <strong>C-DAC BOSS OS</strong> contributor (11 evaluated findings), and <strong>3x NPTEL Elite + Silver</strong> awardee (Top 2% India, DBMS, IIT Kharagpur).
+            Results-driven <strong>Computer Science &amp; Engineering</strong> undergraduate (NNRESGI Hyderabad, Expected 2027) skilled in <strong>Flutter, Python, Flask, Node.js, Java, LangChain RAG, REST APIs,</strong> and <strong>OOP</strong>. Engineered <strong>4 production applications</strong> across mobile, web, and AI systems &mdash; bringing adaptability, technical communication, and leadership, while cutting claims latency by <strong>99% from 14 days to 15 seconds</strong>. Winner of <strong>1st Prize at HackathonZ 2026</strong> (Malla Reddy Univ.), <strong>6th of 260+ teams at LaunchPadX 2026</strong> (SNIST), <strong>C-DAC BOSS OS</strong> contributor (11 evaluated findings), and <strong>3x NPTEL Elite + Silver</strong> awardee (Top 2% in India, DBMS, IIT Kharagpur).
         </p>
     </section>
 
@@ -345,11 +334,9 @@
             <div class="row-sub">
                 <span class="tech-line"><em>Team Project (Team of 4 — Core AI &amp; Backend)</em> | Python, Flask, Ollama (Llama 3.2-Vision), LangChain, FAISS, sqlite-vec, SQLite</span>
             </div>
-            <ul class="bullets">
-                <li><strong>Spearheaded</strong> Policy RAG pipeline (LangChain, FAISS, 768-dim embeddings, SQLite context cache), eliminating hallucinations.</li>
-                <li><strong>Architected</strong> fraud detector via sqlite-vec vector duplicate (&gt;70%) and semantic exclusion (&gt;75%) scoring at ingestion.</li>
-                <li><strong>Accelerated</strong> multimodal OCR (PyPDF2, Tesseract, Vision) + SSE streaming from <strong>3–14 days to &lt;15s</strong> (<strong>100%</strong> across 6 benchmarks).</li>
-            </ul>
+            <div class="bullet-item">&bull; <strong>Spearheaded</strong> Policy RAG pipeline (LangChain, FAISS, 768-dim, SQLite cache), ensuring structured grounding at <strong>100% accuracy</strong>.</div>
+            <div class="bullet-item">&bull; <strong>Architected</strong> sqlite-vec fraud engine flagging above <strong>70% duplicate</strong> and <strong>75% exclusion</strong> similarity matches at ingestion.</div>
+            <div class="bullet-item">&bull; <strong>Accelerated</strong> multimodal OCR (PyPDF2, Tesseract, Vision) + SSE, cutting latency <strong>99% from 14 days to 15 seconds</strong> (<strong>6 tests</strong>).</div>
         </div>
 
         <!-- 2. NexBrief -->
@@ -361,10 +348,8 @@
             <div class="row-sub">
                 <span class="tech-line">Tech: Node.js, Express.js, MongoDB Atlas, Google Gemini API, JWT, node-cron, Brevo HTTPS API, Web Push (PWA)</span>
             </div>
-            <ul class="bullets">
-                <li><strong>Built</strong> 7:00 AM IST aggregation pipeline serving <strong>100+ subscribers</strong> with India-first curation, 7-day dedup, and Gemini summaries.</li>
-                <li><strong>Deployed</strong> 6-digit OTP verification, VAPID Web Push, Port-443 email open tracking, PWA caching, and SEO JSON-LD archives.</li>
-            </ul>
+            <div class="bullet-item">&bull; <strong>Orchestrated</strong> 7:00 AM IST pipeline serving <strong>100+ subscribers</strong> with <strong>60% India / 40% Global</strong> news, <strong>7-day</strong> dedup &amp; Gemini AI.</div>
+            <div class="bullet-item">&bull; <strong>Deployed</strong> <strong>6-digit</strong> OTP verification, VAPID Web Push, dedicated Port-443 Brevo tracking, PWA cache, and SEO JSON-LD.</div>
         </div>
 
         <!-- 3. VoxCalc -->
@@ -376,10 +361,8 @@
             <div class="row-sub">
                 <span class="tech-line">Tech: Flutter, Dart, Provider, GetIt, Hive, Google ML Kit OCR, Speech-to-Text, Custom 2D Canvas, REST API</span>
             </div>
-            <ul class="bullets">
-                <li><strong>Developed</strong> Clean Architecture math suite combining ML Kit OCR (<strong>95% accuracy</strong>), voice NLP, and real-time 2D graphing.</li>
-                <li><strong>Shipped</strong> step-by-step equation/matrix solvers, offline Hive logs (PDF/CSV export), and <strong>156-currency</strong> live conversion.</li>
-            </ul>
+            <div class="bullet-item">&bull; <strong>Developed</strong> Clean Architecture math suite combining Google ML Kit OCR (<strong>95% accuracy</strong>), voice NLP, and 2D graphing.</div>
+            <div class="bullet-item">&bull; <strong>Shipped</strong> step-by-step equation &amp; matrix solvers, offline Hive logs (PDF/CSV export), and <strong>156 live global currencies</strong>.</div>
         </div>
 
         <!-- 4. Personal Finance Tracker (FinTrack) -->
@@ -391,10 +374,8 @@
             <div class="row-sub">
                 <span class="tech-line">Tech: Python, Flask, SQLAlchemy, MySQL 8.0, Chart.js, Flask-Login, Flask-WTF, Flask-Limiter, Pytest, Docker</span>
             </div>
-            <ul class="bullets">
-                <li><strong>Created</strong> full-stack budget app &amp; REST API on 6 MySQL models (Decimal precision) + Chart.js, speeding tracking by <strong>30%</strong>.</li>
-                <li><strong>Secured</strong> sessions with email OTP verification, CSRF guards, IDOR account scoping, and rate limiting (<strong>23/23 Pytest passed</strong>).</li>
-            </ul>
+            <div class="bullet-item">&bull; <strong>Created</strong> full-stack budget app &amp; REST API on <strong>6 MySQL models</strong> (Decimal) + Chart.js, improving efficiency by <strong>30%</strong>.</div>
+            <div class="bullet-item">&bull; <strong>Secured</strong> accounts via email OTP, CSRF, IDOR scoping &amp; rate limiting, achieving a <strong>100% pass rate across 23 Pytest tests</strong>.</div>
         </div>
     </section>
 
@@ -409,9 +390,7 @@
             <div class="row-sub">
                 <span class="sub-italic">Hackers Gurukul &mdash; Information Security &amp; Vulnerability Assessment</span>
             </div>
-            <ul class="bullets">
-                <li><strong>Executed</strong> <strong>10+ hands-on labs</strong> on network vulnerabilities, packet tracing &amp; OWASP Top 10, resolving 10+ threats at <strong>100% rate</strong>.</li>
-            </ul>
+            <div class="bullet-item">&bull; <strong>Executed</strong> <strong>10+ hands-on labs</strong> on network vulnerabilities, packet tracing &amp; OWASP Top 10, resolving 10+ threats at <strong>100% rate</strong>.</div>
         </div>
     </section>
 
@@ -423,7 +402,7 @@
             <div class="skills-row"><span class="skill-cat">Frameworks &amp; Web:</span> Flutter (Android/iOS/Web), Flask, Node.js, Express.js, Provider, Chart.js, TailwindCSS, REST APIs</div>
             <div class="skills-row"><span class="skill-cat">AI &amp; ML Systems:</span> LangChain RAG, Ollama (Llama 3.2, Llama 3.2-Vision), FAISS Vector Search, Tesseract OCR, Google ML Kit</div>
             <div class="skills-row"><span class="skill-cat">Databases &amp; Tools:</span> MySQL, MongoDB Atlas, SQLite (sqlite-vec), Hive, Git, GitHub, Docker, Pytest, VS Code, Render, Netlify</div>
-            <div class="skills-row"><span class="skill-cat">CS Core &amp; Practices:</span> Data Structures &amp; Algorithms, OOP, DBMS, OS, Network Security, Debugging, Unit Testing, CI/CD, SDLC</div>
+            <div class="skills-row"><span class="skill-cat">CS Core &amp; Practices:</span> DSA, OOP, DBMS, OS, Network Security, Debugging, Unit Testing, CI/CD, Agile SDLC</div>
         </div>
     </section>
 
@@ -436,16 +415,16 @@
     <!-- ==================== CERTIFICATIONS ==================== -->
     <section class="section">
         <h2 class="section-title">Certifications</h2>
-        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Programming in Java</strong> (Oct 2026, 12w) &ndash; <strong>88% (Elite + Silver)</strong> | IIT KGP | NPTEL26CS153S1268107543 <a href="https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
-        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Python for Data Science</strong> (Feb 2026, 4w) &ndash; <strong>75% (Elite + Silver)</strong> | IIT Madras | NPTEL26CS80S357303782 <a href="https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
-        <div class="bullet-item">&bull; <strong>NPTEL &ndash; DBMS</strong> (Sep 2025, 8w) &ndash; <strong>78% (Elite + Silver &middot; Top 2% India)</strong> | IIT KGP | NPTEL25CS145S537001497 <a href="https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Programming in Java</strong> (Jul&ndash;Oct 2026, 12 weeks) &ndash; <strong>88% (Elite + Silver)</strong> | IIT Kharagpur <span style="white-space: nowrap;">&middot; ID: NPTEL26CS153S1268107543 <a href="https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></span></div>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Python for Data Science</strong> (Jan&ndash;Feb 2026, 4 weeks) &ndash; <strong>75% (Elite + Silver)</strong> | IIT Madras <span style="white-space: nowrap;">&middot; ID: NPTEL26CS80S357303782 <a href="https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></span></div>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; DBMS</strong> (Jul&ndash;Sep 2025, 8 weeks) &ndash; <strong>78% (Elite + Silver &middot; Top 2% in India)</strong> | IIT Kharagpur <span style="white-space: nowrap;">&middot; ID: NPTEL25CS145S537001497 <a href="https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></span></div>
     </section>
 
     <!-- ==================== ACHIEVEMENTS ==================== -->
     <section class="section">
         <h2 class="section-title">Achievements</h2>
         <div class="bullet-item">&bull; <strong>1st Prize, Web Development &ndash; HackathonZ 2026 (Hack2Hire), Malla Reddy Univ.</strong> (Jul 17&ndash;18, 2026) &ndash; National 24-hr hackathon winner with team Kernel Knights (5); built <em>TruthLens AI</em> news bias &amp; transparency platform.</div>
-        <div class="bullet-item">&bull; <strong>6th of 260+ Teams &ndash; LaunchPadX 2026, SNIST</strong> (Aug 22&ndash;23, 2026) &ndash; National hackathon (<strong>1,200+ participants</strong>, VetriaAI); team Kernel Knights (5); engineered <em>Life Admin AI</em> MCP multi-app action agent.</div>
+        <div class="bullet-item">&bull; <strong>6th of 260+ Teams &ndash; LaunchPadX 2026, SNIST</strong> (Aug 22&ndash;23, 2026) &ndash; National innovation hackathon (<strong>1,200+ participants</strong>, VetriaAI); led 5-member team Kernel Knights to build <em>Life Admin AI</em> MCP multi-app action agent.</div>
         <div class="bullet-item">&bull; <strong>C-DAC BOSS OS Bug Bounty Challenge 2026</strong> (Jul 7&ndash;8, 2026) &ndash; PAN-India 36-hr authorized OS security assessment of BOSS OS; submitted <strong>11 findings, all evaluated</strong> by C-DAC jury.</div>
         <div class="bullet-item">&bull; <strong>MSME Idea Hackathon</strong> &ndash; Shortlisted for <strong>Stage 2</strong>, Ministry of MSME, Govt. of India (Aug 2026).</div>
     </section>
