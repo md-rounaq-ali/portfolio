@@ -14,7 +14,7 @@
     <meta property="og:title" content="Mohammed Rounaq Ali — Resume">
     <meta property="og:description" content="Software Developer skilled in Python, Flutter, Java, LangChain RAG, REST APIs, and Mobile/Web architecture.">
     <meta property="og:url" content="https://md-rounaq-ali.netlify.app/assets/resume.html">
-    <meta property="og:image" content="https://md-rounaq-ali.netlify.app/assets/og-image.png">
+    <meta property="og:image" content="https://md-rounaq-ali.netlify.app/assets/profile-avatar.png">
 
     <!-- Favicon Suite -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -28,9 +28,6 @@
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#ffffff">
 
-    <!-- Latin Modern Web Font for authentic LaTeX typography -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/latin-modern-web@1.0.0/style/latin-modern.css">
-
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
@@ -42,7 +39,7 @@
         "alternateName": "Md Rounaq Ali",
         "jobTitle": "Software Developer",
         "url": "https://md-rounaq-ali.netlify.app/",
-        "image": "https://md-rounaq-ali.netlify.app/assets/profile.jpg",
+        "image": "https://md-rounaq-ali.netlify.app/assets/profile-avatar.png",
         "email": "mailto:tabrasali7@gmail.com",
         "telephone": "+919030059421",
         "address": {
@@ -69,12 +66,15 @@
             margin: 0; padding: 0; box-sizing: border-box;
         }
 
-        body { font-size: 8.4pt;
-            line-height: 1.20;
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #f1f5f9;
+            color: #000000;
+            font-size: 10pt;
+            line-height: 1.16;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* ===== Download Button ===== */
         /* ===== Action Bar (Top Right) ===== */
         .action-bar {
             position: fixed;
@@ -83,7 +83,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(255, 255, 255, 0.96);
             padding: 5px 8px;
             border-radius: 6px;
             box-shadow: 0 4px 16px rgba(0,0,0,0.12);
@@ -105,18 +105,13 @@
             gap: 6px;
             transition: background 0.15s ease, transform 0.15s ease;
         }
-        .action-btn:hover {
-            background: #222222;
-            transform: translateY(-1px);
-        }
+        .action-btn:hover { background: #222222; transform: translateY(-1px); }
         .action-btn.secondary {
             background: #ffffff;
             color: #000000 !important;
             border: 1px solid #000000;
         }
-        .action-btn.secondary:hover {
-            background: #f1f5f9;
-        }
+        .action-btn.secondary:hover { background: #f1f5f9; }
 
         /* ===== A4 Page ===== */
         .page {
@@ -124,103 +119,113 @@
             min-height: 297mm;
             margin: 16px auto;
             background: #ffffff;
-            padding: 4.8mm 10.5mm 4.0mm 10.5mm;
+            padding: 7mm 10mm 6mm 10mm;
             box-shadow: 0 4px 20px rgba(0,0,0,0.08);
             color: #000000;
         }
 
         /* ===== Header ===== */
-        .header { text-align: center; margin-bottom: 4px; }
+        .header { text-align: center; margin-bottom: 6px; }
         .name {
-            font-size: 17pt;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 16pt;
             font-weight: bold;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
             color: #000000;
             margin-bottom: 2px;
+            line-height: 1.15;
         }
         .contact-row {
-            font-size: 8.4pt;
+            font-size: 10pt;
             color: #000000;
-            line-height: 1.35;
+            line-height: 1.18;
         }
-        .contact-row a {
-            color: #000000;
-            text-decoration: underline;
-        }
-        .sep { margin: 0 3px; color: #000000; }
+        .contact-row a { color: #000000; text-decoration: underline; }
+        .sep { margin: 0 4px; color: #000000; }
 
         /* ===== Sections ===== */
-        .section { margin-bottom: 2.2px; }
+        .section { margin-bottom: 5.5px; }
+        .section:last-child { margin-bottom: 0; }
         .section-title {
-            font-size: 9.2pt;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 12pt;
             font-weight: bold;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.3px;
             color: #000000;
             border-bottom: 1px solid #000000;
             padding-bottom: 1px;
-            margin-bottom: 2px;
+            margin-bottom: 3px;
+            line-height: 1.15;
+        }
+
+        .summary-text {
+            font-size: 10pt;
+            color: #000000;
+            line-height: 1.18;
+            text-align: justify;
         }
 
         /* ===== Items ===== */
-        .item { margin-bottom: 1.8px; }
+        .item { margin-bottom: 4px; }
         .item:last-child { margin-bottom: 0; }
 
         .row-main {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            font-size: 8.4pt;
+            font-size: 10pt;
+            line-height: 1.16;
         }
-        .title-bold { font-weight: bold; color: #000000; }
+        .title-bold { font-weight: bold; color: #000000; font-size: 10pt; }
         .meta-right {
-            font-size: 8.4pt;
+            font-size: 10pt;
             color: #000000;
             white-space: nowrap;
             text-align: right;
-            margin-left: 6px;
+            margin-left: 8px;
         }
         .meta-right a { color: #000000; text-decoration: underline; }
         .row-sub {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            font-size: 8.4pt;
+            font-size: 10pt;
+            line-height: 1.15;
             margin-top: 0.5px;
             color: #000000;
         }
-        .sub-italic { font-style: italic; color: #000000; }
-        .tech-tags { font-size: 8.4pt; color: #000000; }
+        .sub-italic { font-style: italic; color: #000000; font-size: 10pt; }
+        .tech-line { font-size: 10pt; color: #000000; line-height: 1.15; }
 
         /* ===== Bullets ===== */
         ul.bullets {
             list-style-type: disc;
-            margin-left: 14px;
-            margin-top: 0.5px;
+            margin-left: 15px;
+            margin-top: 1px;
         }
         ul.bullets li {
-            font-size: 8.4pt;
+            font-size: 10pt;
             color: #000000;
-            line-height: 1.20;
+            line-height: 1.16;
             margin-bottom: 1px;
         }
         ul.bullets li:last-child { margin-bottom: 0; }
         strong { font-weight: bold; color: #000000; }
 
-        /* ===== Skills ===== */
-        .skills-list { display: flex; flex-direction: column; gap: 1px; }
-        .skills-row { font-size: 8.4pt; color: #000000; line-height: 1.23; }
+        /* ===== Compact Lists ===== */
+        .skills-list { display: flex; flex-direction: column; gap: 1.5px; }
+        .skills-row { font-size: 10pt; color: #000000; line-height: 1.16; }
         .skill-cat { font-weight: bold; color: #000000; }
 
-        /* ===== Achievements & Certs ===== */
         .bullet-item {
-            font-size: 8.4pt;
+            font-size: 10pt;
             color: #000000;
-            line-height: 1.20;
+            line-height: 1.16;
             margin-bottom: 1.5px;
-            padding-left: 14px;
-            text-indent: -14px;
+            padding-left: 13px;
+            text-indent: -13px;
         }
         .bullet-item:last-child { margin-bottom: 0; }
         .bullet-item a { color: #000000; text-decoration: underline; }
@@ -228,11 +233,11 @@
         /* ===== Print Styles ===== */
         @page {
             size: A4 portrait;
-            margin: 5mm 9.5mm 4.5mm 9.5mm;
+            margin: 7mm 10mm 6mm 10mm;
         }
 
         @media print {
-            body { font-size: 8.4pt; }
+            body { background: #fff; font-size: 10pt; }
             .action-bar { display: none !important; }
             .page {
                 width: 100%;
@@ -255,26 +260,18 @@
             <polyline points="7 10 12 15 17 10"/>
             <line x1="12" y1="15" x2="12" y2="3"/>
         </svg>
-        <span>Download PDF</span>
+        Download PDF
     </a>
-    <a href="Mohammed_Rounaq_Ali_Resume.docx" download="Mohammed_Rounaq_Ali_Resume.docx" class="action-btn" title="Download ATS Word DOCX">
+    <a href="Mohammed_Rounaq_Ali_Resume.docx" download="Mohammed_Rounaq_Ali_Resume.docx" class="action-btn secondary" title="Download 1-Page ATS Word Document">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
             <polyline points="14 2 14 8 20 8"/>
             <line x1="16" y1="13" x2="8" y2="13"/>
             <line x1="16" y1="17" x2="8" y2="17"/>
-            <polyline points="10 9 9 9 8 9"/>
         </svg>
-        <span>Download DOCX</span>
+        Download DOCX
     </a>
-    <button class="action-btn secondary" onclick="window.print()" title="Print / Save as PDF">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="6 9 6 2 18 2 18 9"/>
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
-            <rect x="6" y="14" width="12" height="8"/>
-        </svg>
-        <span>Print</span>
-    </button>
+    <button class="action-btn secondary" onclick="window.print()" title="Print / Save via Browser">Print</button>
 </div>
 
 <div class="page">
@@ -288,7 +285,7 @@
             <span>+91 9030059421</span>
             <span class="sep">|</span>
             <a href="mailto:tabrasali7@gmail.com">tabrasali7@gmail.com</a>
-            <span class="sep">|</span>
+            <br>
             <a href="https://linkedin.com/in/md-rounaq-ali" target="_blank" rel="noopener">linkedin.com/in/md-rounaq-ali</a>
             <span class="sep">|</span>
             <a href="https://github.com/md-rounaq-ali" target="_blank" rel="noopener">github.com/md-rounaq-ali</a>
@@ -297,154 +294,21 @@
         </div>
     </header>
 
-    <!-- ==================== PROFESSIONAL SUMMARY ==================== -->
+    <!-- ==================== 1. PROFESSIONAL SUMMARY ==================== -->
     <section class="section">
         <h2 class="section-title">Professional Summary</h2>
-        <p style="font-size:8.45pt; color:#000000; line-height:1.23;">
-            Analytical and results-driven <strong>Computer Science &amp; Engineering (B.Tech)</strong> student at NNRESGI Hyderabad (graduating 2027) with expertise in <strong>Flutter, Python, Flask, Java, LangChain RAG, REST APIs,</strong> and <strong>OOP</strong>. Architected and deployed <strong>4 production-grade applications</strong> across mobile, web, and AI platforms &mdash; including a team-engineered automated claims processing system cutting adjudication latency by <strong>&gt;99% (14 days to &lt;15s)</strong>. Demonstrated strong <strong>problem-solving, collaborative teamwork, technical communication, and agile engineering</strong>, winning <strong>1st Prize at HackathonZ 2026</strong> (Malla Reddy Univ.), ranking <strong>6th of 260+ teams at LaunchPadX 2026</strong> (SNIST), contributing 11 evaluated findings to the PAN-India C-DAC BOSS OS security assessment, and earning <strong>3 NPTEL Elite + Silver certifications</strong> (Top 2% in India for DBMS, IIT Kharagpur).
+        <p class="summary-text">
+            <strong>Computer Science &amp; Engineering</strong> undergraduate (NNRESGI Hyderabad, 2027) specializing in <strong>Full-Stack Web, Flutter, and Generative AI</strong>. Delivered <strong>4 production applications</strong> spanning local RAG claims adjudication, daily tech intelligence, OCR math tooling, and finance analytics. Won <strong>1st Prize</strong> at HackathonZ 2026, ranked <strong>6th of 260+ teams</strong> at LaunchPadX 2026, and earned <strong>3 NPTEL Elite + Silver</strong> awards (Top 2% nationwide in DBMS).
         </p>
     </section>
 
-    <!-- ==================== TECHNICAL SKILLS ==================== -->
-    <section class="section">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-list">
-            <div class="skills-row">
-                <span class="skill-cat">Programming Languages:</span> Python, Java, C, Dart, SQL, HTML5, CSS3, JavaScript
-            </div>
-            <div class="skills-row">
-                <span class="skill-cat">Frameworks &amp; Libraries:</span> Flutter (Android/iOS/Web), Flask, LangChain, REST APIs, Google ML Kit, Provider, TailwindCSS, Lottie
-            </div>
-            <div class="skills-row">
-                <span class="skill-cat">AI &amp; Machine Learning:</span> Ollama (Llama 3.2, Llama 3.2-Vision), LangChain RAG, FAISS Vector Search, Tesseract OCR, NLP, Context Caching
-            </div>
-            <div class="skills-row">
-                <span class="skill-cat">Databases &amp; Tools:</span> MySQL, SQLite, sqlite-vec, Git, GitHub, Render, Netlify, VS Code, Android Studio, Postman, Linux Shell
-            </div>
-            <div class="skills-row">
-                <span class="skill-cat">Core CS &amp; Practices:</span> Data Structures &amp; Algorithms, OOP, DBMS, OS, Network Security, Debugging, Unit Testing, CI/CD, SDLC
-            </div>
-            <div class="skills-row">
-                <span class="skill-cat">Soft Skills &amp; Methodologies:</span> Agile/Scrum, Problem-Solving, Teamwork &amp; Collaboration, Technical Communication, Leadership, Analytical Thinking, Adaptability, Time Management
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== KEY PROJECTS ==================== -->
-    <section class="section">
-        <h2 class="section-title">Technical Projects &amp; Software Development</h2>
-
-        <!-- ClaimTrackr -->
-        <div class="item">
-            <div class="row-main">
-                <span class="title-bold">ClaimTrackr — AI-Powered Automated Insurance Claims Processing System</span>
-                <span class="meta-right">Nov 2026 | <a href="https://github.com/md-rounaq-ali/AI-Powered-Automated-Insurance-Claims-Processing-System" target="_blank" rel="noopener">GitHub</a></span>
-            </div>
-            <div class="row-sub">
-                <span class="sub-italic">Team Project — Core AI &amp; Backend Developer (Team of 4)</span>
-            </div>
-            <div class="row-sub">
-                <span class="tech-tags">Tech: Python, Flask, Ollama (Llama 3.2-Vision), LangChain, FAISS, sqlite-vec, Tesseract OCR, TailwindCSS, SQLite</span>
-            </div>
-            <ul class="bullets">
-                <li>Spearheaded <strong>Policy RAG pipeline</strong> using LangChain, FAISS, and 768-dim embeddings with SQLite context cache, delivering verified policy grounding with zero hallucinations.</li>
-                <li>Architected <strong>multi-factor fraud detection engine</strong> using sqlite-vec vector duplicate detection (&gt;70% similarity) and semantic exclusion matching (&gt;75% similarity), preventing fraudulent claims at ingestion.</li>
-                <li>Co-engineered <strong>SSE streaming API</strong> and structured JSON prompt rulebook, cutting end-to-end adjudication time from <strong>3–14 days to under 15 seconds</strong> (&gt;99% latency reduction).</li>
-                <li>Integrated multimodal document ingestion pipeline (<strong>PyPDF2 + Tesseract OCR + Llama 3.2-Vision</strong> fallback), achieving <strong>100% correct adjudication</strong> across 6 standardized validation benchmarks.</li>
-            </ul>
-        </div>
-
-        <!-- NexBrief -->
-        <div class="item">
-            <div class="row-main">
-                <span class="title-bold">NexBrief — Dedicated IT Intelligence Newsletter Platform</span>
-                <span class="meta-right">Jun 2026 | <a href="https://github.com/md-rounaq-ali/nexbrief-daily-it-intelligence-platform" target="_blank" rel="noopener">GitHub</a> | <a href="https://nexbrief-news.onrender.com/" target="_blank" rel="noopener">Live Demo</a></span>
-            </div>
-            <div class="row-sub">
-                <span class="tech-tags">Tech: Python, Flask, RESTful APIs, AI Content Curation, Automated Scheduling, Render</span>
-            </div>
-            <ul class="bullets">
-                <li>Scaled platform to <strong>100+ active subscribers</strong> with <strong>99.9% uptime</strong> by architecting automated aggregation pipeline processing <strong>50+ articles daily</strong> across 8 technical domains.</li>
-                <li>Engineered debounced caching and batched fetch pipelines, reducing average page load time by <strong>40%</strong> and cutting redundant API calls by <strong>60%</strong>.</li>
-            </ul>
-        </div>
-
-        <!-- VoxCalc -->
-        <div class="item">
-            <div class="row-main">
-                <span class="title-bold">VoxCalc — AI-Powered Cross-Platform Computation Suite</span>
-                <span class="meta-right">May 2026 | <a href="https://github.com/md-rounaq-ali/VoxCalc" target="_blank" rel="noopener">GitHub</a> | <a href="https://md-rounaq-ali.github.io/VoxCalc/" target="_blank" rel="noopener">Live Demo</a></span>
-            </div>
-            <div class="row-sub">
-                <span class="tech-tags">Tech: Flutter, Dart, Google ML Kit OCR, Voice NLP, Custom Canvas, REST API Integration</span>
-            </div>
-            <ul class="bullets">
-                <li>Achieved <strong>95% recognition accuracy</strong> on handwritten and printed expressions by integrating <strong>Google ML Kit OCR</strong> pipeline with custom voice NLP input parsing and equation normalization.</li>
-                <li>Maintained consistent <strong>60 FPS rendering rate</strong> across <strong>50+ mathematical equation types</strong> with zero UI thread latency on Android, iOS, and Web via custom Canvas rendering engine.</li>
-            </ul>
-        </div>
-
-        <!-- Block Crush -->
-        <div class="item">
-            <div class="row-main">
-                <span class="title-bold">Block Crush — High-Performance Mobile Puzzle Game</span>
-                <span class="meta-right">Mar 2026 | <a href="https://github.com/md-rounaq-ali/block-crush-game" target="_blank" rel="noopener">GitHub</a> | <a href="https://md-rounaq-ali.github.io/block-crush-game/" target="_blank" rel="noopener">Live Demo</a></span>
-            </div>
-            <div class="row-sub">
-                <span class="tech-tags">Tech: Flutter, Dart, RepaintBoundary Optimization, Provider State Management, Lottie</span>
-            </div>
-            <ul class="bullets">
-                <li>Reduced frame drops by <strong>80%</strong> and sustained <strong>60 FPS performance</strong> on low-end <strong>2GB RAM</strong> devices via RepaintBoundary widget isolation and GPU layer caching.</li>
-                <li>Increased average user session duration by <strong>25%</strong> and decreased re-render overhead by <strong>35%</strong> using Provider reactive state management and Lottie micro-interactions.</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- ==================== EXPERIENCE & TRAINING ==================== -->
-    <section class="section">
-        <h2 class="section-title">Experience &amp; Practical Training</h2>
-        <div class="item">
-            <div class="row-main">
-                <span class="title-bold">Cyber Security Student Enrichment Program</span>
-                <span class="meta-right">Jan 2026 | Hyderabad, India</span>
-            </div>
-            <div class="row-sub">
-                <span class="sub-italic">Hackers Gurukul — Information Security &amp; Vulnerability Assessment</span>
-            </div>
-            <ul class="bullets">
-                <li>Completed <strong>10+ hands-on security labs</strong> analyzing network vulnerability vectors, packet tracing, and OWASP Top 10 guidelines; neutralized <strong>10+ simulated cyber threats</strong> with 100% resolution rate in timed defense simulations.</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- ==================== ACHIEVEMENTS ==================== -->
-    <section class="section">
-        <h2 class="section-title">Achievements</h2>
-
-        <div class="bullet-item">
-            • <strong>1st Prize, Web Development – HackathonZ 2026 (Hack2Hire), Malla Reddy University</strong> (Jul 17–18, 2026) – National 24-hr hackathon; <strong>1st in category</strong> with team Kernel Knights (5 members); built <strong>TruthLens AI</strong>, an AI-powered news transparency platform comparing coverage across publishers and detecting bias.
-        </div>
-
-        <div class="bullet-item">
-            • <strong>6th of 260+ teams – LaunchPadX 2026, SNIST</strong> (Aug 22–23, 2026) – National innovation hackathon, <strong>1,200+ participants</strong>, with VetriaAI; team Kernel Knights (5); built <strong>Life Admin AI</strong>, an AI agent that takes context from multiple daily apps via MCPs and performs actions instead of just recommendations.
-        </div>
-
-        <div class="bullet-item">
-            • <strong>C-DAC BOSS OS Bug Bounty Challenge 2026</strong> (Jul 7–8, 2026) – PAN-India 36-hr authorized OS security assessment of BOSS OS; team submitted <strong>11 findings, all evaluated</strong> by C-DAC jury.
-        </div>
-
-        <div class="bullet-item">
-            • <strong>MSME Idea Hackathon</strong> – Shortlisted for Stage 2, Ministry of MSME, Govt of India (Aug 2026).
-        </div>
-    </section>
-
-    <!-- ==================== EDUCATION ==================== -->
+    <!-- ==================== 2. EDUCATION ==================== -->
     <section class="section">
         <h2 class="section-title">Education</h2>
 
         <div class="item">
             <div class="row-main">
-                <span class="title-bold">B.Tech, Computer Science and Engineering</span>
+                <span class="title-bold">B.Tech in Computer Science and Engineering</span>
                 <span class="meta-right">2023 – 2027</span>
             </div>
             <div class="row-sub">
@@ -453,44 +317,138 @@
             </div>
         </div>
 
-        <div class="item" style="margin-top: 1px;">
+        <div class="item">
             <div class="row-main">
-                <span class="title-bold">Intermediate (Class 12, MPC Stream) &nbsp;|&nbsp; Achieved Grade A</span>
+                <span><strong>Intermediate (Class 12, MPC Stream)</strong> &mdash; Grade A, <em>Deccan's New Chaitanya Junior College</em></span>
                 <span class="meta-right">2021 – 2023</span>
-            </div>
-            <div class="row-sub">
-                <span class="sub-italic">Deccan's New Chaitanya Junior College</span>
-                <span class="meta-right">Hyderabad, India</span>
             </div>
         </div>
 
-        <div class="item" style="margin-top: 1px;">
+        <div class="item">
             <div class="row-main">
-                <span class="title-bold">Secondary School Certificate (Class 10) — Mathematics &amp; Science &nbsp;|&nbsp; Achieved Grade O</span>
+                <span><strong>SSC (Class 10, Math &amp; Science)</strong> &mdash; Grade O, <em>Shakuntala Grammar High School</em></span>
                 <span class="meta-right">Jun 2020 – Mar 2021</span>
-            </div>
-            <div class="row-sub">
-                <span class="sub-italic">Shakuntala Grammar High School</span>
-                <span class="meta-right">Hyderabad, India</span>
             </div>
         </div>
     </section>
 
+    <!-- ==================== 3. ACADEMIC PROJECTS ==================== -->
+    <section class="section">
+        <h2 class="section-title">Academic Projects</h2>
+
+        <!-- 1. ClaimTrackr -->
+        <div class="item">
+            <div class="row-main">
+                <span class="title-bold">ClaimTrackr — AI-Powered Insurance Claims Processing System</span>
+                <span class="meta-right">Nov 2026 | <a href="https://github.com/md-rounaq-ali/AI-Powered-Automated-Insurance-Claims-Processing-System" target="_blank" rel="noopener">GitHub</a></span>
+            </div>
+            <div class="row-sub">
+                <span class="tech-line"><em>Team of 4 (Core AI &amp; Backend)</em> | Python, Flask, Ollama (Llama 3.2, Vision), LangChain, FAISS, sqlite-vec, SQLite</span>
+            </div>
+            <ul class="bullets">
+                <li><strong>Architected</strong> 768-dim Policy RAG pipeline (LangChain, FAISS, SQLite cache) and sqlite-vec fraud scorer (&gt;70% duplicate match).</li>
+                <li><strong>Accelerated</strong> multimodal extraction (PyPDF2, Tesseract OCR, Vision) via SSE streams from <strong>3–14 days to &lt;15s</strong> (<strong>6/6</strong> tests).</li>
+            </ul>
+        </div>
+
+        <!-- 2. NexBrief -->
+        <div class="item">
+            <div class="row-main">
+                <span class="title-bold">NexBrief — Automated Daily IT Intelligence Platform</span>
+                <span class="meta-right">Jun 2026 | <a href="https://github.com/md-rounaq-ali/nexbrief-daily-it-intelligence-platform" target="_blank" rel="noopener">GitHub</a> | <a href="https://nexbrief-news.onrender.com/" target="_blank" rel="noopener">Live Demo</a></span>
+            </div>
+            <div class="row-sub">
+                <span class="tech-line">Node.js, Express.js, MongoDB Atlas, Google Gemini API, JWT, Brevo HTTPS API, Web Push (PWA)</span>
+            </div>
+            <ul class="bullets">
+                <li><strong>Built</strong> scheduled 7:00 AM IST aggregation pipeline serving <strong>100+ subscribers</strong> with 7-day deduplication and Gemini summaries.</li>
+                <li><strong>Deployed</strong> OTP auth, VAPID push notifications, Port-443 email open tracking, installable PWA caching, and JSON-LD archives.</li>
+            </ul>
+        </div>
+
+        <!-- 3. VoxCalc -->
+        <div class="item">
+            <div class="row-main">
+                <span class="title-bold">VoxCalc — AI-Powered Cross-Platform Computation Suite</span>
+                <span class="meta-right">May 2026 | <a href="https://github.com/md-rounaq-ali/VoxCalc" target="_blank" rel="noopener">GitHub</a> | <a href="https://md-rounaq-ali.github.io/VoxCalc/" target="_blank" rel="noopener">Live Demo</a></span>
+            </div>
+            <div class="row-sub">
+                <span class="tech-line">Flutter, Dart, Provider, GetIt, Hive, Google ML Kit OCR, Speech-to-Text, Custom 2D Canvas</span>
+            </div>
+            <ul class="bullets">
+                <li><strong>Developed</strong> Clean Architecture math suite combining ML Kit camera OCR (<strong>95% accuracy</strong>), voice NLP, and 2D function graphing.</li>
+                <li><strong>Shipped</strong> step-by-step equation/matrix solvers, offline Hive logs with PDF/CSV export, and <strong>156-currency</strong> live conversion.</li>
+            </ul>
+        </div>
+
+        <!-- 4. Personal Finance Tracker (FinTrack) -->
+        <div class="item">
+            <div class="row-main">
+                <span class="title-bold">FinTrack — Personal Finance Tracker</span>
+                <span class="meta-right">Mar 2026 | <a href="https://github.com/md-rounaq-ali/personal-finance-tracker" target="_blank" rel="noopener">GitHub</a> | <a href="https://personal-finance-tracker-l1n2.onrender.com" target="_blank" rel="noopener">Live Demo</a></span>
+            </div>
+            <div class="row-sub">
+                <span class="tech-line">Python, Flask, SQLAlchemy, MySQL 8.0, Chart.js, Flask-Login, Pytest, Docker</span>
+            </div>
+            <ul class="bullets">
+                <li><strong>Created</strong> full-stack budget app &amp; REST API backed by 6 MySQL models (Decimal precision) and Chart.js (<strong>30%</strong> faster tracking).</li>
+                <li><strong>Secured</strong> sessions via 6-digit email OTP auth, CSRF tokens, IDOR scoping, and rate limiting (<strong>23/23 passing Pytest tests</strong>).</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & PRACTICAL TRAINING ==================== -->
+    <section class="section">
+        <h2 class="section-title">Experience &amp; Practical Training</h2>
+        <div class="item">
+            <div class="row-main">
+                <span><strong>Cyber Security Student Enrichment Program</strong> &mdash; <em>Hackers Gurukul</em></span>
+                <span class="meta-right">Jan 2026 | Hyderabad, India</span>
+            </div>
+            <ul class="bullets">
+                <li><strong>Executed</strong> <strong>10+ security labs</strong> covering packet tracing, vulnerability auditing, and OWASP Top 10 defenses, resolving all threats.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS ==================== -->
+    <section class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-list">
+            <div class="skills-row"><span class="skill-cat">Languages:</span> Python, Java, C, Dart, SQL, JavaScript, HTML5, CSS3</div>
+            <div class="skills-row"><span class="skill-cat">Frameworks &amp; AI:</span> Flask, Node.js, Express.js, Flutter, LangChain, Ollama, FAISS, Google ML Kit, Chart.js, TailwindCSS</div>
+            <div class="skills-row"><span class="skill-cat">Databases &amp; Tools:</span> MySQL, MongoDB Atlas, SQLite (sqlite-vec), Hive, Git, GitHub, Docker, Pytest, Render, Netlify</div>
+            <div class="skills-row"><span class="skill-cat">CS Fundamentals:</span> Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems, REST APIs, CI/CD, SDLC</div>
+        </div>
+    </section>
+
+    <!-- ==================== SOFT SKILLS ==================== -->
+    <section class="section">
+        <h2 class="section-title">Soft Skills</h2>
+        <div class="skills-row">Problem-Solving &amp; Analytical Thinking &bull; Teamwork &amp; Collaboration</div>
+    </section>
+
     <!-- ==================== CERTIFICATIONS ==================== -->
-    <section class="section" style="margin-bottom:0;">
+    <section class="section">
         <h2 class="section-title">Certifications</h2>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Programming in Java</strong> (IIT Kharagpur, Oct 2026) &ndash; <strong>88%, Elite + Silver</strong> | NPTEL26CS153S1268107543 <a href="https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; Python for Data Science</strong> (IIT Madras, Feb 2026) &ndash; <strong>75%, Elite + Silver</strong> | NPTEL26CS80S357303782 <a href="https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
+        <div class="bullet-item">&bull; <strong>NPTEL &ndash; DBMS</strong> (IIT Kharagpur, Sep 2025) &ndash; <strong>78%, Elite + Silver (Top 2%)</strong> | NPTEL25CS145S537001497 <a href="https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a></div>
+    </section>
 
-        <div class="bullet-item">
-            • <strong>NPTEL – Programming in Java</strong> (Jul–Oct 2026, 12 weeks) – <strong>88% (Elite + Silver)</strong> | IIT Kharagpur | ID: NPTEL26CS153S1268107543 <a href="https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a>
-        </div>
+    <!-- ==================== ACHIEVEMENTS ==================== -->
+    <section class="section">
+        <h2 class="section-title">Achievements</h2>
+        <div class="bullet-item">&bull; <strong>1st Prize, Web Development &ndash; HackathonZ 2026</strong> (Malla Reddy Univ., Jul 2026): Won national event with <em>TruthLens AI</em>.</div>
+        <div class="bullet-item">&bull; <strong>6th of 260+ Teams &ndash; LaunchPadX 2026</strong> (SNIST &amp; VetriaAI, Aug 2026): Top 2.3% of 1,200+ peers via <em>Life Admin AI</em> (MCP).</div>
+        <div class="bullet-item">&bull; <strong>C-DAC BOSS OS Bug Bounty Challenge 2026</strong> (Jul 2026): Submitted <strong>11 evaluated findings</strong> in 36-hr national audit.</div>
+        <div class="bullet-item">&bull; <strong>MSME Idea Hackathon</strong> (Ministry of MSME, Govt. of India, Aug 2026): Selected for <strong>Stage 2 National Shortlist</strong> for incubation.</div>
+    </section>
 
-        <div class="bullet-item">
-            • <strong>NPTEL – Python for Data Science</strong> (Jan–Feb 2026, 4 weeks) – <strong>75% (Elite + Silver)</strong> | IIT Madras | ID: NPTEL26CS80S357303782 <a href="https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a>
-        </div>
-
-        <div class="bullet-item">
-            • <strong>NPTEL – Database Management Systems</strong> (Jul–Sep 2025, 8 weeks) – <strong>78% (Elite + Silver · Top 2% in India)</strong> | IIT Kharagpur | ID: NPTEL25CS145S537001497 <a href="https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf" target="_blank" rel="noopener">[Certificate]</a>
-        </div>
+    <!-- ==================== LANGUAGES ==================== -->
+    <section class="section">
+        <h2 class="section-title">Languages</h2>
+        <div class="skills-row">English, Hindi, Telugu</div>
     </section>
 
 </div>
