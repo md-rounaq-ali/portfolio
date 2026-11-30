@@ -839,6 +839,20 @@ body.light-mode .cursor-glow { opacity: 0.5; }
     gap: 10px;
 }
 
+
+.footer-google-link {
+    color: var(--accent-secondary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.footer-google-link:hover {
+    color: #fff;
+    text-decoration: underline;
+    text-shadow: 0 0 8px var(--accent-glow);
+}
+
 .meta-dot {
     color: var(--border-hover);
 }
