@@ -1,36 +1,43 @@
 /* ==================== Portfolio JS ==================== */
 
-// ---- Preloader ----
-window.addEventListener('load', () => {
-    const preloader = document.getElementById('preloader');
-    setTimeout(() => preloader.classList.add('hidden'), 1500);
-});
+// ---- Preloader (non-blocking fast reveal for users & crawlers) ----
+(function initPreloader() {
+    const hidePreloader = () => {
+        const preloader = document.getElementById('preloader');
+        if (preloader && !preloader.classList.contains('hidden')) {
+            preloader.classList.add('hidden');
+        }
+    };
+    document.addEventListener('DOMContentLoaded', () => setTimeout(hidePreloader, 120));
+    window.addEventListener('load', hidePreloader);
+    setTimeout(hidePreloader, 600);
+})();
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    // ---- Custom Cursor ----
+    // ---- Custom Cursor (desktop fine pointers only) ----
     const cursor = document.getElementById('customCursor');
     const cursorDot = document.getElementById('customCursorDot');
-    let cursorX = 0, cursorY = 0, dotX = 0, dotY = 0;
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && cursor && cursorDot) {
+        let cursorX = 0, cursorY = 0, dotX = 0, dotY = 0;
 
-    document.addEventListener('mousemove', (e) => {
-        cursorX = e.clientX; cursorY = e.clientY;
-        cursorDot.style.left = cursorX + 'px';
-        cursorDot.style.top = cursorY + 'px';
-    });
-    // Smooth cursor ring follows with slight lag
-    (function animateCursor() {
-        dotX += (cursorX - dotX) * 0.12;
-        dotY += (cursorY - dotY) * 0.12;
-        cursor.style.left = (dotX) + 'px';
-        cursor.style.top = (dotY) + 'px';
-        requestAnimationFrame(animateCursor);
-    })();
-    // Hover effect on interactive elements
-    document.querySelectorAll('a, button, .cert-card, .skill-tag, .contact-link-item').forEach(el => {
-        el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
-        el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
-    });
+        document.addEventListener('mousemove', (e) => {
+            cursorX = e.clientX; cursorY = e.clientY;
+            cursorDot.style.left = cursorX + 'px';
+            cursorDot.style.top = cursorY + 'px';
+        }, { passive: true });
+        (function animateCursor() {
+            dotX += (cursorX - dotX) * 0.12;
+            dotY += (cursorY - dotY) * 0.12;
+            cursor.style.left = dotX + 'px';
+            cursor.style.top = dotY + 'px';
+            requestAnimationFrame(animateCursor);
+        })();
+        document.querySelectorAll('a, button, .cert-card, .skill-tag, .contact-link-item').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
+        });
+    }
     // ---- Theme Toggle ----
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
@@ -142,16 +149,27 @@ document.addEventListener('DOMContentLoaded', () => {
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry, i) => {
             if (entry.isIntersecting) {
-                setTimeout(() => entry.target.classList.add('visible'), i * 100);
+                setTimeout(() => entry.target.classList.add('visible'), i * 50);
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    }, { threshold: 0.02, rootMargin: '0px 0px 40px 0px' });
 
     document.querySelectorAll('.animate-on-scroll').forEach((el, i) => {
-        el.style.transitionDelay = `${(i % 4) * 80}ms`;
-        observer.observe(el);
+        el.style.transitionDelay = `${(i % 4) * 60}ms`;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 1.1) {
+            el.classList.add('visible');
+        } else {
+            observer.observe(el);
+        }
     });
+    // Ensure sections never stay hidden for automated bots or no-scroll captures
+    setTimeout(() => {
+        document.querySelectorAll('.animate-on-scroll:not(.visible)').forEach(el => {
+            el.classList.add('visible');
+        });
+    }, 500);
 
     // ---- Counter Animation ----
     const counterObserver = new IntersectionObserver((entries) => {
@@ -415,18 +433,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else if (cmdLower === 'about') {
                     reply = `<div class="terminal-line output-text">Hi, I'm Md Rounaq Ali! I am a B.Tech Computer Science student graduating in 2027. I specialize in building secure, high-performance web and mobile products. Passionate about problem-solving and software architecture.</div>`;
                 } else if (cmdLower === 'skills') {
-                    reply = `<div class="terminal-line output-text"><strong>Languages:</strong> Python, Java, C, Dart, SQL<br>
-                             <strong>Frameworks & Libraries:</strong> Flutter, Flask, LangChain, TailwindCSS<br>
-                             <strong>AI/ML:</strong> Ollama (Llama 3.2), RAG (FAISS), Tesseract OCR, Google ML Kit NLP<br>
-                             <strong>Databases:</strong> MySQL, SQLite, sqlite-vec<br>
-                             <strong>DevOps/Tools:</strong> Git, GitHub, Render, Netlify, REST APIs, CI/CD</div>`;
+                    reply = `<div class="terminal-line output-text"><strong>Languages:</strong> Python, Java, C, Dart, SQL, HTML5, CSS3, JavaScript<br>
+                             <strong>Frameworks &amp; Libraries:</strong> Flutter, Flask, Node.js, Express.js, LangChain, Chart.js, TailwindCSS<br>
+                             <strong>AI/ML:</strong> Ollama (Llama 3.2), RAG (FAISS), Google Gemini API, Tesseract OCR, Google ML Kit<br>
+                             <strong>Databases:</strong> MySQL, MongoDB Atlas, SQLite, sqlite-vec<br>
+                             <strong>DevOps/Tools:</strong> Docker, Git, GitHub, Pytest, Render, Netlify, REST APIs, CI/CD</div>`;
                 } else if (cmdLower === 'projects') {
                     reply = `<div class="terminal-line output-text"><strong>Featured Projects:</strong><br>
-                             - <strong>ClaimTrackr</strong> (Python, LangChain, RAG, Ollama — AI Insurance Claims System · Team Project)<br>
-                             - <strong>NexBrief</strong> (Python, Flask — AI &amp; IT Newsletter Platform · 100+ subscribers)<br>
+                             - <strong>ClaimTrackr</strong> (Python, Flask, LangChain RAG, Ollama — AI Insurance Claims System · Team Project)<br>
+                             - <strong>NexBrief</strong> (Node.js, Express.js, MongoDB Atlas, Gemini AI — IT Newsletter Platform · 100+ subscribers)<br>
                              - <strong>VoxCalc</strong> (Flutter, Dart, Google ML Kit — AI Computation Suite · 95% OCR accuracy)<br>
+                             - <strong>FinTrack</strong> (Python, Flask, SQLAlchemy, MySQL 8.0, Pytest — Personal Finance Tracker)<br>
                              - <strong>Block Crush</strong> (Flutter, Dart — 60+ FPS puzzle game)<br>
-                             - <strong>FinTrack</strong> (Python, Flask, MySQL — Finance Tracker)<br>
                              - <strong>Weather Intel</strong> (Flutter, REST API — Real-time weather app)</div>`;
                 } else if (cmdLower === 'achievements' || cmdLower === 'awards' || cmdLower === 'hackathons') {
                     reply = `<div class="terminal-line output-text"><strong>🏆 Honors &amp; Hackathon Achievements:</strong><br>

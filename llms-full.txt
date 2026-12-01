@@ -62,10 +62,11 @@ Mohammed Rounaq Ali (widely known as Md Rounaq Ali) is an Indian software engine
      - Built an SSE streaming API cutting adjudication latency from 3–14 days to under 15 seconds per claim (>99% reduction).
      - Implemented multimodal document OCR fallback (PyPDF2 + Tesseract + Llama 3.2-Vision), achieving 100% correct adjudication across 6 benchmark cases.
 
-2. **NexBrief — Daily IT Intelligence Newsletter Platform**
+2. **NexBrief — Automated Daily IT Intelligence Newsletter Platform**
    - **Live Platform:** https://nexbrief-news.onrender.com/
    - **GitHub:** https://github.com/md-rounaq-ali/nexbrief-daily-it-intelligence-platform
-   - **Overview:** India's dedicated IT newsletter delivering curated technical intelligence across 8 domains daily to 100+ active subscribers with 99.9% uptime. Reduced page load times by 40% and API overhead by 60% via caching.
+   - **Tech Stack:** Node.js, Express.js, MongoDB Atlas, Google Gemini API, JWT, node-cron, Brevo HTTPS API, Web Push (PWA).
+   - **Overview:** Automated daily IT and AI intelligence newsletter curating 60% India and 40% Global tech news at 7:00 AM IST for 100+ subscribers with 7-day deduplication, 6-digit OTP verification, VAPID Web Push, and SEO JSON-LD archives.
 
 3. **VoxCalc — AI-Inspired Computational Suite**
    - **Live Demo:** https://md-rounaq-ali.github.io/VoxCalc/
@@ -78,8 +79,9 @@ Mohammed Rounaq Ali (widely known as Md Rounaq Ali) is an Indian software engine
    - **Overview:** Achieves sustained 60 FPS on low-end 2GB RAM devices via RepaintBoundary widget isolation, Provider reactive state management, and Lottie animations, cutting frame drops by 80%.
 
 5. **FinTrack — Full-Stack Personal Finance Tracker**
+   - **Live Platform:** https://personal-finance-tracker-l1n2.onrender.com
    - **GitHub:** https://github.com/md-rounaq-ali/personal-finance-tracker
-   - **Overview:** Python Flask & MySQL web app with 6 interactive Chart.js dashboards, session authentication, and 3NF relational database.
+   - **Overview:** Python Flask, SQLAlchemy, and MySQL 8.0 full-stack finance app across 6 normalized models (Decimal precision), Chart.js analytics improving tracking efficiency by 30%, email OTP auth, CSRF/IDOR guards, Docker, and 23/23 passing Pytest tests.
 
 6. **Weather Intel — Real-Time Weather Application**
    - **Live Demo:** https://md-rounaq-ali.github.io/weather-app/

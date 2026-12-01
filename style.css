@@ -311,6 +311,7 @@ body.light-mode .cursor-glow { opacity: 0.5; }
     width:100%; 
     height:100%; 
     object-fit:cover;
+    object-position: center 20%;
     border-radius: 50%;
     display: block;
     border: 3px solid var(--bg-primary);
@@ -337,6 +338,7 @@ body.light-mode .cursor-glow { opacity: 0.5; }
 }
 .detail-item:hover { border-color: var(--accent-primary); color: var(--text-primary); }
 .detail-item i { color: var(--accent-primary); width:16px; flex-shrink:0; }
+.about-cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
 
 /* ==================== Skills ==================== */
 .skills-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
@@ -923,9 +925,7 @@ body.light-mode .footer-google-pill:hover {
     }
 }
 
-/* ==================== Scroll-reveal Animations ==================== */
-.animate-on-scroll { opacity:0; transform:translateY(32px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.animate-on-scroll.visible { opacity:1; transform:translateY(0); }
+/* Scroll-reveal styles defined below under Scroll Reveal Animations */
 
 /* ==================== Responsive ==================== */
 @media (max-width:1024px) { .skills-grid { grid-template-columns:repeat(2,1fr); } }
@@ -1007,7 +1007,7 @@ body.light-mode .footer-google-pill:hover {
     position: fixed; inset: 0; z-index: 9999;
     background: var(--bg-primary);
     display: flex; align-items: center; justify-content: center;
-    transition: opacity 0.5s ease, visibility 0.5s ease;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
 }
 .preloader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
 .preloader-inner { text-align: center; }
@@ -1028,7 +1028,7 @@ body.light-mode .footer-google-pill:hover {
     height: 100%; width: 0%;
     background: var(--accent-gradient);
     border-radius: 3px;
-    animation: preloader-load 1.8s cubic-bezier(0.4,0,0.2,1) forwards;
+    animation: preloader-load 0.45s cubic-bezier(0.4,0,0.2,1) forwards;
 }
 @keyframes preloader-load {
     0% { width: 0%; }
@@ -1211,6 +1211,10 @@ body.light-mode .footer-google-pill:hover {
 .ty-btn:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 14px 36px var(--accent-glow); }
 
 /* ==================== Scroll Reveal Animations ==================== */
+.hero .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+}
 .animate-on-scroll {
     opacity: 0;
     transform: translateY(32px);
@@ -1307,9 +1311,9 @@ body.light-mode .footer-google-pill:hover {
     width: 100%;
     overflow: hidden;
     padding: 40px 0;
-    background: rgba(255, 255, 255, 0.02);
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: var(--bg-card);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
     margin-top: 40px;
 }
 
@@ -1457,7 +1461,7 @@ body.light-mode .footer-google-pill:hover {
 }
 
 .terminal-line.output-text {
-    color: var(--text-secondary);
+    color: #cbd5e1;
     padding-left: 10px;
     border-left: 2px solid rgba(108, 92, 231, 0.4);
 }
@@ -1689,7 +1693,11 @@ body.light-mode .footer-google-pill:hover {
     font-size: 0.72rem;
     padding: 3px 8px;
     border-radius: 4px;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--bg-card);
     color: var(--text-secondary);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--border-color);
 }
+body.light-mode .gold-pill { color: #9a6700; background: rgba(217, 119, 6, 0.12); border-color: rgba(217, 119, 6, 0.3); }
+body.light-mode .cyan-pill { color: #0e7490; background: rgba(8, 145, 178, 0.10); border-color: rgba(8, 145, 178, 0.28); }
+body.light-mode .shield-pill { color: #c0392b; background: rgba(220, 38, 38, 0.10); border-color: rgba(220, 38, 38, 0.25); }
+body.light-mode .purple-pill { color: #5a4bd1; background: rgba(90, 75, 209, 0.10); border-color: rgba(90, 75, 209, 0.25); }

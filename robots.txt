@@ -1,15 +1,13 @@
-# Robots.txt for md-rounaq-ali.netlify.app
+# Robots.txt for https://md-rounaq-ali.netlify.app
 User-agent: *
 Allow: /
 
-# Dedicated Googlebot Rules
+# Dedicated Googlebot Directives
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
-Allow: /assets/
 Allow: /
 
 # XML Sitemap Directive
 Sitemap: https://md-rounaq-ali.netlify.app/sitemap.xml
-Host: https://md-rounaq-ali.netlify.app

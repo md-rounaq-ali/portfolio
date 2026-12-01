@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
@@ -7,23 +8,43 @@
     <!-- Main Developer Portfolio Homepage -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+            <image:title>Md Rounaq Ali - Software Engineer and AI Developer</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/claimtrackr.jpg</image:loc>
+            <image:title>ClaimTrackr AI Insurance Claims Processing System</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/nexbrief-v2.jpg</image:loc>
+            <image:title>NexBrief Automated Daily IT Intelligence Platform</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/voxcalc.jpg</image:loc>
+            <image:title>VoxCalc AI Computational Suite</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/fintrack.png</image:loc>
+            <image:title>FinTrack Personal Finance Tracker</image:title>
+        </image:image>
     </url>
 
     <!-- Interactive & ATS Resume Page -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/assets/resume.html</loc>
-        <lastmod>2026-11-21</lastmod>
-        <changefreq>monthly</changefreq>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
 
     <!-- Sitelink 1: 1st Prize, Web Development — HackathonZ 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/hackathonz-2026-1st-prize/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -31,7 +52,7 @@
     <!-- Sitelink 2: SNIST Hackathon 6th Rank — LaunchPadX 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/launchpadx-snist-6th-rank/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -39,7 +60,7 @@
     <!-- Sitelink 3: C-DAC BOSS OS Bug Bounty Challenge 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>
@@ -47,7 +68,7 @@
     <!-- Sitelink 4: MSME Idea Hackathon — Stage 2 Shortlist -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/msme-idea-hackathon/</loc>
-        <lastmod>2026-11-21</lastmod>
+        <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
     </url>

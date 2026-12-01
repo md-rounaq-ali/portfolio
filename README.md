@@ -50,9 +50,9 @@ Instead of standard static bio descriptions, the portfolio hosts a fully functio
 * **HTML Sanitization Security:** All CLI commands undergo character escaping filters before rendering in the DOM, preventing Cross-Site Scripting (XSS) input vulnerabilities.
 
 ### 2. 📄 Multi-Format ATS Resume Engine (HTML, 1-Page PDF & 1-Page DOCX)
-* **LaTeX Computer Modern Typography:** High-aesthetic serif resume built with Latin Modern typography, Harvard/Resume Worded academic layout, and 100% monochrome black styling.
-* **Dual Download Channels:** Features instant one-click downloads for both **1-Page Vector PDF** (`Mohammed_Rounaq_Ali_Resume.pdf`) and **1-Page Word DOCX** (`Mohammed_Rounaq_Ali_Resume.docx`) designed specifically for high ATS scanner compatibility (ResumeGo, Jobscan, Taleo, Workday).
-* **High ATS Metric Density:** Contains 13+ quantified achievements (>99% latency reduction, 100% benchmark accuracy, 60 FPS rendering, 40% load time reduction) and comprehensive soft skills integration (Agile/Scrum, Problem-Solving, Teamwork, Technical Communication, Leadership).
+* **Recruiter-Standard Times New Roman Typography:** Classic serif resume (`16pt` header, `12pt` section headings, `10pt` body) with crisp monochrome black styling (`#000000`) and full-page A4 balance.
+* **Dual Download Channels:** Features instant one-click downloads for both **1-Page Vector PDF** (`Mohammed_Rounaq_Ali_Resume.pdf`) and **1-Page Word DOCX** (`Mohammed_Rounaq_Ali_Resume.docx`) built with semantic headings and native list formatting for high ATS scanner compatibility (ResumeGo, Jobscan, Taleo, Workday).
+* **Verified Metric & Skill Coverage:** Highlights quantified engineering impact (`>99%` adjudication latency reduction from `14 days` to `15s`, `100%` Pytest pass rate across `23` tests, `95%` OCR accuracy, `30%` tracking efficiency gain, `100+` subscribers) alongside targeted core and soft skills.
 
 ### 3. 📋 Recruiter Friction-Reduction Clipboard API
 * Integrated one-click copy triggers into contact sections (Email and Phone).
@@ -114,7 +114,7 @@ Below is a reference of the commands built directly into the CLI controller:
 | **Design Framework** | CSS3 (Modern Glassmorphism) | Custom CSS variables, responsive CSS Grid / Flexbox layouts, dark theme tokens, and keyframe animations |
 | **Logic & CLI Engine** | Modern ES6+ JavaScript | Keyboard event bindings, in-memory command history buffer, DOM manipulation, and clipboard copy triggers |
 | **Form Processing** | EmailJS API | Asynchronous serverless email dispatch directly to primary inbox with confetti visual triggers |
-| **Document Generation** | Python 3 + python-docx + Chromium | Automated 1-page A4 PDF and ATS-compliant DOCX resume compilation |
+| **Document Generation** | Python 3 + python-docx + Edge Headless | Automated 1-page A4 PDF and ATS-compliant semantic DOCX resume compilation |
 
 ---
 
@@ -134,11 +134,11 @@ portfolio-website/
 │   ├── block-crush.jpg                    # Block Crush Flutter puzzle game preview
 │   ├── fintrack.png                       # FinTrack personal finance tracker preview
 │   ├── weather-v2.jpg                     # Weather Intel Flutter REST API preview
-│   ├── profile-avatar.png                 # Professional profile representation
+│   ├── profile-pic.png                    # Professional profile portrait
 │   ├── nptel-logo.png                     # Verified NPTEL certification logo badge
 │   ├── Mohammed_Rounaq_Ali_Resume.pdf     # 1-Page A4 ATS-optimized PDF resume
 │   ├── Mohammed_Rounaq_Ali_Resume.docx    # 1-Page ATS-optimized Word DOCX resume
-│   ├── resume.html                        # LaTeX-styled responsive resume webpage
+│   ├── resume.html                        # Times New Roman responsive resume webpage
 │   ├── DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf # NPTEL Elite+Silver DBMS certificate
 │   ├── PROGRAMMING_IN_JAVA-NPTEL.pdf      # NPTEL Elite+Silver Java certificate
 │   ├── PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf  # NPTEL Elite+Silver Python certificate

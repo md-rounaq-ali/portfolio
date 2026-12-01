@@ -1,3 +1,15 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=300, must-revalidate
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=300, must-revalidate
+
 /favicon.ico
   Cache-Control: public, max-age=604800
   Access-Control-Allow-Origin: *
@@ -9,6 +21,9 @@
 /assets/favicon*
   Cache-Control: public, max-age=604800
   Access-Control-Allow-Origin: *
+
+/assets/profile-pic.png
+  Cache-Control: public, max-age=86400, must-revalidate
 
 /site.webmanifest
   Content-Type: application/manifest+json; charset=utf-8

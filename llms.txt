@@ -30,7 +30,7 @@ He is widely recognized for:
 
 ## Core Technical Competencies
 - **Languages:** Python, Java, C, Dart, SQL, HTML5, CSS3, JavaScript
-- **Mobile & Web:** Flutter (Android/iOS/Web), Flask, RESTful API Integration, TailwindCSS, Chart.js, Lottie
-- **AI & Machine Learning:** Ollama (Llama 3.2, Llama 3.2-Vision), LangChain RAG, FAISS Vector Search, sqlite-vec, Google ML Kit OCR, Tesseract OCR, NLP
-- **Databases & DevOps:** MySQL, SQLite, FAISS, Git, GitHub, Render, Netlify, VS Code, Android Studio, Postman, Linux Shell, CI/CD
+- **Mobile & Web:** Flutter (Android/iOS/Web), Flask, Node.js, Express.js, RESTful API Integration, TailwindCSS, Chart.js, Provider
+- **AI & Machine Learning:** Ollama (Llama 3.2, Llama 3.2-Vision), LangChain RAG, Google Gemini API, FAISS Vector Search, sqlite-vec, Google ML Kit OCR, Tesseract OCR, NLP
+- **Databases & DevOps:** MySQL, MongoDB Atlas, SQLite, Hive, Docker, Pytest, Git, GitHub, Render, Netlify, VS Code, Android Studio, Postman, Linux Shell, CI/CD
 - **Practices & Soft Skills:** Agile/Scrum, Problem-Solving, Teamwork & Collaboration, Technical Communication, Leadership, Analytical Thinking, Adaptability, Time Management
