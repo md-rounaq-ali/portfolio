@@ -648,8 +648,8 @@ body.light-mode .cursor-glow { opacity: 0.5; }
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 1.35fr 1fr 1.2fr 1fr;
-    gap: 48px;
+    grid-template-columns: 1.25fr 0.85fr 1.15fr 1.15fr 0.95fr;
+    gap: 36px;
     align-items: flex-start;
 }
 
@@ -902,6 +902,12 @@ body.light-mode .footer-google-pill:hover {
 }
 
 /* Footer Responsive Queries */
+@media (max-width: 1120px) {
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+    }
+}
 @media (max-width: 992px) {
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1651,6 +1657,14 @@ body.light-mode .footer-google-pill:hover {
     color: var(--text-primary);
     margin-bottom: 6px;
     line-height: 1.35;
+}
+.achievement-title-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.achievement-title-link:hover {
+    color: var(--accent-secondary);
 }
 
 .achievement-sub {

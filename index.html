@@ -68,17 +68,32 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
         as="style">
 
-    <!-- JSON-LD: BreadcrumbList for Google Rich Snippet Navigation -->
+    <!-- JSON-LD: BreadcrumbList & SiteNavigationElement for Google Sitelinks -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://md-rounaq-ali.netlify.app/" },
-        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://md-rounaq-ali.netlify.app/#projects" },
-        { "@type": "ListItem", "position": 3, "name": "Skills", "item": "https://md-rounaq-ali.netlify.app/#skills" },
-        { "@type": "ListItem", "position": 4, "name": "Certifications", "item": "https://md-rounaq-ali.netlify.app/#certifications" },
-        { "@type": "ListItem", "position": 5, "name": "Resume", "item": "https://md-rounaq-ali.netlify.app/assets/resume.html" }
+        { "@type": "ListItem", "position": 2, "name": "1st Prize, Web Development", "item": "https://md-rounaq-ali.netlify.app/achievements/hackathonz-2026-1st-prize/" },
+        { "@type": "ListItem", "position": 3, "name": "SNIST Hackathon 6th Rank", "item": "https://md-rounaq-ali.netlify.app/achievements/launchpadx-snist-6th-rank/" },
+        { "@type": "ListItem", "position": 4, "name": "C-DAC BOSS OS Bug Bounty", "item": "https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/" },
+        { "@type": "ListItem", "position": 5, "name": "MSME Idea Hackathon", "item": "https://md-rounaq-ali.netlify.app/achievements/msme-idea-hackathon/" },
+        { "@type": "ListItem", "position": 6, "name": "Resume", "item": "https://md-rounaq-ali.netlify.app/assets/resume.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Key Highlights & Pages",
+      "itemListElement": [
+        { "@type": "SiteNavigationElement", "position": 1, "name": "Resume & CV", "url": "https://md-rounaq-ali.netlify.app/assets/resume.html" },
+        { "@type": "SiteNavigationElement", "position": 2, "name": "1st Prize, Web Development", "url": "https://md-rounaq-ali.netlify.app/achievements/hackathonz-2026-1st-prize/" },
+        { "@type": "SiteNavigationElement", "position": 3, "name": "SNIST Hackathon 6th Rank", "url": "https://md-rounaq-ali.netlify.app/achievements/launchpadx-snist-6th-rank/" },
+        { "@type": "SiteNavigationElement", "position": 4, "name": "C-DAC BOSS OS Bug Bounty", "url": "https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/" },
+        { "@type": "SiteNavigationElement", "position": 5, "name": "MSME Idea Hackathon", "url": "https://md-rounaq-ali.netlify.app/achievements/msme-idea-hackathon/" }
       ]
     }
     </script>
@@ -770,7 +785,7 @@
                         <div class="achievement-icon gold"><i class="fas fa-trophy"></i></div>
                         <span class="achievement-pill gold-pill">1st Prize &middot; Web Development</span>
                     </div>
-                    <h3 class="achievement-title">HackathonZ 2026 (Hack2Hire)</h3>
+                    <h3 class="achievement-title"><a href="/achievements/hackathonz-2026-1st-prize/" class="achievement-title-link">1st Prize, Web Development &mdash; HackathonZ 2026</a></h3>
                     <p class="achievement-sub"><i class="fas fa-university"></i> Malla Reddy University &middot; Hyderabad</p>
                     <p class="achievement-date"><i class="far fa-calendar-alt"></i> July 17&ndash;18, 2026</p>
                     <p class="achievement-desc">
@@ -782,8 +797,8 @@
                         <span>TruthLens AI</span>
                         <span>NLP &amp; Bias Detection</span>
                     </div>
-                    <a href="achievements/hackathonz-2026-1st-prize/index.html" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
-                        <span>View Case Study</span>
+                    <a href="/achievements/hackathonz-2026-1st-prize/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                        <span>HackathonZ 2026 Case Study</span>
                         <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -794,7 +809,7 @@
                         <div class="achievement-icon cyan"><i class="fas fa-medal"></i></div>
                         <span class="achievement-pill cyan-pill">6th of 260+ Teams (Top 2.3%)</span>
                     </div>
-                    <h3 class="achievement-title">LaunchPadX 2026 &mdash; National Innovation Hackathon</h3>
+                    <h3 class="achievement-title"><a href="/achievements/launchpadx-snist-6th-rank/" class="achievement-title-link">SNIST Hackathon 6th Rank &mdash; LaunchPadX 2026</a></h3>
                     <p class="achievement-sub"><i class="fas fa-university"></i> SNIST &middot; in collaboration with VetriaAI</p>
                     <p class="achievement-date"><i class="far fa-calendar-alt"></i> August 22&ndash;23, 2026</p>
                     <p class="achievement-desc">
@@ -806,8 +821,8 @@
                         <span>Life Admin AI</span>
                         <span>Model Context Protocol (MCP)</span>
                     </div>
-                    <a href="achievements/launchpadx-snist-6th-rank/index.html" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
-                        <span>View Case Study</span>
+                    <a href="/achievements/launchpadx-snist-6th-rank/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                        <span>LaunchPadX 2026 Case Study</span>
                         <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -818,7 +833,7 @@
                         <div class="achievement-icon shield-icon"><i class="fas fa-shield-alt"></i></div>
                         <span class="achievement-pill shield-pill">National Security Assessment</span>
                     </div>
-                    <h3 class="achievement-title">C-DAC BOSS OS Bug Bounty Challenge 2026</h3>
+                    <h3 class="achievement-title"><a href="/achievements/cdac-boss-os-bug-bounty/" class="achievement-title-link">C-DAC BOSS OS Bug Bounty Challenge 2026</a></h3>
                     <p class="achievement-sub"><i class="fas fa-shield-virus"></i> Centre for Development of Advanced Computing (C-DAC)</p>
                     <p class="achievement-date"><i class="far fa-calendar-alt"></i> July 7&ndash;8, 2026</p>
                     <p class="achievement-desc">
@@ -830,8 +845,8 @@
                         <span>Kernel &amp; OS Security</span>
                         <span>C-DAC Jury Review</span>
                     </div>
-                    <a href="achievements/cdac-boss-os-bug-bounty/index.html" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
-                        <span>View Assessment Details</span>
+                    <a href="/achievements/cdac-boss-os-bug-bounty/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                        <span>C-DAC Security Assessment</span>
                         <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -842,7 +857,7 @@
                         <div class="achievement-icon purple"><i class="fas fa-lightbulb"></i></div>
                         <span class="achievement-pill purple-pill">Stage 2 National Shortlist</span>
                     </div>
-                    <h3 class="achievement-title">MSME Idea Hackathon</h3>
+                    <h3 class="achievement-title"><a href="/achievements/msme-idea-hackathon/" class="achievement-title-link">MSME Idea Hackathon &mdash; Stage 2 Shortlist</a></h3>
                     <p class="achievement-sub"><i class="fas fa-landmark"></i> Ministry of MSME &middot; Government of India</p>
                     <p class="achievement-date"><i class="far fa-calendar-alt"></i> August 2026</p>
                     <p class="achievement-desc">
@@ -854,8 +869,8 @@
                         <span>Govt of India</span>
                         <span>Incubation Evaluation</span>
                     </div>
-                    <a href="achievements/msme-idea-hackathon/index.html" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
-                        <span>View Initiative Details</span>
+                    <a href="/achievements/msme-idea-hackathon/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                        <span>MSME Idea Hackathon Details</span>
                         <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -1031,18 +1046,29 @@
                 <div class="footer-col">
                     <h4 class="footer-col-header">QUICK LINKS</h4>
                     <ul class="footer-nav-list">
-                        <li><a href="#hero">Home</a></li>
+                        <li><a href="/">Home</a></li>
                         <li><a href="#about">About Me</a></li>
                         <li><a href="#skills">Skills &amp; Tech Stack</a></li>
-                        <li><a href="#projects">Selected Work</a></li>
-                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#certifications">Certifications</a></li>
-                        <li><a href="assets/resume.html" target="_blank">Interactive Resume</a></li>
+                        <li><a href="/assets/resume.html">Resume</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
 
-                <!-- Column 3: Contact Info -->
+                <!-- Column 3: Highlights (Google Sitelink Targets) -->
+                <div class="footer-col">
+                    <h4 class="footer-col-header">HIGHLIGHTS</h4>
+                    <ul class="footer-nav-list">
+                        <li><a href="/achievements/hackathonz-2026-1st-prize/">1st Prize, Web Development</a></li>
+                        <li><a href="/achievements/launchpadx-snist-6th-rank/">SNIST Hackathon 6th Rank</a></li>
+                        <li><a href="/achievements/cdac-boss-os-bug-bounty/">C-DAC BOSS OS Bug Bounty</a></li>
+                        <li><a href="/achievements/msme-idea-hackathon/">MSME Idea Hackathon</a></li>
+                        <li><a href="/assets/Mohammed_Rounaq_Ali_Resume.pdf">Download Resume PDF</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
                 <div class="footer-col">
                     <h4 class="footer-col-header">CONTACT INFO</h4>
                     <div class="footer-contact-details">
@@ -1062,7 +1088,7 @@
                     </div>
                 </div>
 
-                <!-- Column 4: Follow Me -->
+                <!-- Column 5: Follow Me -->
                 <div class="footer-col">
                     <h4 class="footer-col-header">FOLLOW ME</h4>
                     <div class="footer-social-row">
