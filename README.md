@@ -135,10 +135,12 @@ portfolio-website/
 │   ├── fintrack.png                       # FinTrack personal finance tracker preview
 │   ├── weather-v2.jpg                     # Weather Intel Flutter REST API preview
 │   ├── profile-pic.png                    # Professional profile portrait
+│   ├── Infosys-logo.png                   # Infosys Foundation certification logo badge
 │   ├── nptel-logo.png                     # Verified NPTEL certification logo badge
 │   ├── Mohammed_Rounaq_Ali_Resume.pdf     # 1-Page A4 ATS-optimized PDF resume
 │   ├── Mohammed_Rounaq_Ali_Resume.docx    # 1-Page ATS-optimized Word DOCX resume
 │   ├── resume.html                        # Times New Roman responsive resume webpage
+│   ├── JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf # Infosys Foundation & ICT Academy certificate
 │   ├── DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf # NPTEL Elite+Silver DBMS certificate
 │   ├── PROGRAMMING_IN_JAVA-NPTEL.pdf      # NPTEL Elite+Silver Java certificate
 │   ├── PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf  # NPTEL Elite+Silver Python certificate

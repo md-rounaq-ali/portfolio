@@ -106,6 +106,7 @@ Mohammed Rounaq Ali (widely known as Md Rounaq Ali) is an Indian software engine
 - **B.Tech, Computer Science and Engineering** | 2023–2027 | Nalla Narasimha Reddy Education Society's Group of Institutions (NNRESGI), Hyderabad.
 - **Intermediate (Class 12, MPC Stream) — Grade A** | 2021–2023 | Deccan's New Chaitanya Junior College, Hyderabad.
 - **Secondary School Certificate (Class 10) — Grade O** | 2020–2021 | Shakuntala Grammar High School, Hyderabad.
+- **Infosys Foundation & ICT Academy — Java Software Developer** | Nov–Dec 2026 | Grade A | C.No: G-2026-G6417-0011.
 - **NPTEL Database Management Systems** | Jul–Sep 2025 | Elite + Silver · Ranked in Top 2% in India | IIT Kharagpur.
 - **NPTEL Programming in Java** | Jul–Oct 2026 | Elite + Silver · 88% | IIT Kharagpur.
 - **NPTEL Python for Data Science** | Jan–Feb 2026 | Elite + Silver · 75% | IIT Madras.
