@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClaimTrackr — AI Insurance Claims Processing System (RAG &amp; Fraud Detection) | Md Rounaq Ali</title>
+    <meta name="description" content="ClaimTrackr is an AI-powered automated insurance claims adjudication system by Md Rounaq Ali (NNRG Hyderabad). Reduces review latency >99% from 14 days to under 15 seconds using LangChain RAG, FAISS, Ollama Llama 3.2-Vision, and sqlite-vec.">
+    <meta name="author" content="Md Rounaq Ali">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://md-rounaq-ali.netlify.app/projects/claimtrackr/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="ClaimTrackr — AI Insurance Claims Adjudication System | Md Rounaq Ali">
+    <meta property="og:description" content="Automated insurance claims processing with LangChain RAG, FAISS, sqlite-vec fraud detection, and multimodal OCR — cutting review latency from 14 days to under 15s.">
+    <meta property="og:url" content="https://md-rounaq-ali.netlify.app/projects/claimtrackr/">
+    <meta property="og:image" content="https://md-rounaq-ali.netlify.app/assets/claimtrackr.jpg">
+    <meta property="og:image:alt" content="ClaimTrackr AI Insurance Claims Processing Architecture Preview">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ClaimTrackr — AI Insurance Claims Processing | Md Rounaq Ali">
+    <meta name="twitter:description" content="Built at NNRG Hyderabad: Policy RAG (100% grounding), sqlite-vec fraud detection, and >99% latency reduction.">
+    <meta name="twitter:image" content="https://md-rounaq-ali.netlify.app/assets/claimtrackr.jpg">
+
+    <!-- Favicon Suite -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#0a0e17">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "ClaimTrackr — AI-Powered Automated Insurance Claims Processing System",
+          "description": "Automated insurance claims adjudication system featuring a LangChain RAG pipeline, FAISS vector search, sqlite-vec fraud duplicate detection, and SSE streaming reducing review latency from 14 days to under 15 seconds.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web Browser",
+          "programmingLanguage": ["Python", "Flask", "LangChain", "SQLite"],
+          "url": "https://github.com/md-rounaq-ali/AI-Powered-Automated-Insurance-Claims-Processing-System",
+          "mainEntityOfPage": "https://md-rounaq-ali.netlify.app/projects/claimtrackr/",
+          "image": "https://md-rounaq-ali.netlify.app/assets/claimtrackr.jpg",
+          "author": {
+            "@type": "Person",
+            "name": "Md Rounaq Ali",
+            "alternateName": ["Mohammed Rounaq Ali", "Rounaq Ali"],
+            "url": "https://md-rounaq-ali.netlify.app/",
+            "email": "mailto:md.rounaqali@gmail.com",
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Nalla Narasimha Reddy Education Society's Group of Institutions",
+              "alternateName": ["NNRG", "NNRESGI"],
+              "url": "https://nnrg.edu.in/"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/md-rounaq-ali/",
+              "https://github.com/md-rounaq-ali",
+              "https://dev.to/mdrounaqali",
+              "https://md-rounaq-ali.hashnode.dev/"
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://md-rounaq-ali.netlify.app/" },
+            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://md-rounaq-ali.netlify.app/#projects" },
+            { "@type": "ListItem", "position": 3, "name": "ClaimTrackr", "item": "https://md-rounaq-ali.netlify.app/projects/claimtrackr/" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        :root {
+            --bg-primary: #0a0e17;
+            --card-bg: rgba(15, 23, 42, 0.78);
+            --card-border: rgba(108, 92, 231, 0.24);
+            --text-primary: #f8fafc;
+            --text-secondary: #a2b1c6;
+            --accent-primary: #6c5ce7;
+            --accent-secondary: #00cec9;
+            --accent-gradient: linear-gradient(135deg, #6c5ce7, #00cec9);
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg-primary); color: var(--text-primary);
+            line-height: 1.65; min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden;
+        }
+        .nav {
+            padding: 18px 32px; display: flex; justify-content: space-between; align-items: center;
+            background: rgba(10, 14, 23, 0.88); backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--card-border); position: sticky; top: 0; z-index: 100;
+        }
+        .nav-logo { font-weight: 800; font-size: 1.3rem; color: #fff; text-decoration: none; letter-spacing: 1px; }
+        .nav-logo span { color: var(--accent-secondary); }
+        .nav-actions { display: flex; gap: 18px; align-items: center; }
+        .back-link {
+            display: inline-flex; align-items: center; gap: 8px;
+            color: var(--accent-secondary); text-decoration: none; font-weight: 600; font-size: 0.9rem;
+            transition: all 0.2s ease;
+        }
+        .back-link:hover { color: #fff; transform: translateX(-2px); }
+        .main-container { max-width: 900px; margin: 36px auto 64px; padding: 0 24px; flex: 1; width: 100%; }
+        .article-card {
+            background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px;
+            padding: 36px 40px; backdrop-filter: blur(16px); box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+            position: relative; overflow: hidden;
+        }
+        .article-card::after {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--accent-gradient);
+        }
+        .hero-banner {
+            width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1); margin-bottom: 24px;
+        }
+        .badge-pill {
+            display: inline-flex; align-items: center; gap: 7px; font-size: 0.78rem; font-weight: 700;
+            padding: 6px 14px; border-radius: 20px; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;
+            background: rgba(108, 92, 231, 0.16); color: #a29bfe; border: 1px solid rgba(108, 92, 231, 0.35);
+        }
+        h1.article-title {
+            font-size: 2.05rem; font-weight: 800; margin-bottom: 12px; line-height: 1.28;
+            background: linear-gradient(135deg, #ffffff 45%, #cbd5e1);
+            -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .meta-bar {
+            display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.88rem; color: var(--text-secondary);
+            margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .meta-bar span { display: inline-flex; align-items: center; gap: 6px; }
+        .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+        .cta-btn {
+            display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 10px;
+            font-size: 0.88rem; font-weight: 600; text-decoration: none; transition: all 0.2s ease;
+        }
+        .cta-primary { background: var(--accent-gradient); color: #fff; box-shadow: 0 6px 20px rgba(108,92,231,0.32); }
+        .cta-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(108,92,231,0.45); }
+        .cta-outline { background: rgba(255,255,255,0.04); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.16); }
+        .cta-outline:hover { border-color: var(--accent-secondary); color: #fff; transform: translateY(-2px); }
+        .metrics-strip {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 22px 0;
+        }
+        .metric-box {
+            padding: 14px; border-radius: 10px; background: rgba(108,92,231,0.08);
+            border: 1px solid rgba(108,92,231,0.22); text-align: center;
+        }
+        .metric-num { display: block; font-size: 1.25rem; font-weight: 800; color: var(--accent-secondary); }
+        .metric-lbl { font-size: 0.78rem; color: var(--text-secondary); }
+        .content-body h2 { font-size: 1.32rem; margin: 26px 0 10px; color: #fff; font-weight: 700; }
+        .content-body p { color: var(--text-secondary); font-size: 1rem; margin-bottom: 14px; line-height: 1.72; }
+        .content-body strong { color: var(--text-primary); }
+        .highlight-box {
+            background: rgba(108, 92, 231, 0.08); border-left: 3px solid var(--accent-primary);
+            padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 18px 0; font-size: 0.95rem; color: #cbd5e1;
+        }
+        .tags-row {
+            display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        .tag {
+            font-size: 0.78rem; padding: 5px 12px; border-radius: 6px;
+            background: rgba(255,255,255,0.05); color: var(--text-secondary); border: 1px solid rgba(255,255,255,0.1);
+        }
+        .related-nav {
+            margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px;
+        }
+        .related-link {
+            display: flex; flex-direction: column; gap: 4px; padding: 15px 16px; border-radius: 12px;
+            background: var(--card-bg); border: 1px solid var(--card-border); text-decoration: none;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .related-link:hover { transform: translateY(-3px); border-color: var(--accent-secondary); }
+        .related-kicker { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--accent-secondary); }
+        .related-title { font-size: 0.9rem; font-weight: 600; color: #f8fafc; }
+        .footer {
+            padding: 28px 24px; color: var(--text-secondary); font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.06); display: flex; justify-content: center;
+            align-items: center; flex-wrap: wrap; gap: 14px 24px; text-align: center;
+        }
+        .footer a { color: var(--accent-secondary); text-decoration: none; }
+        .footer a:hover { color: #fff; }
+        .footer-creator-search { display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 10px; }
+        .footer-google-pill {
+            display: inline-flex; align-items: center; gap: 6px; padding: 6px 15px; border-radius: 9999px;
+            background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.30);
+            color: #38bdf8 !important; font-size: 0.84rem; font-weight: 600; text-decoration: none; transition: all 0.25s ease;
+        }
+        .footer-google-pill:hover { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.65); transform: translateY(-2px); }
+        @media (max-width: 600px) {
+            .nav { padding: 14px 18px; }
+            .main-container { padding: 0 16px; margin: 20px auto 40px; }
+            .article-card { padding: 22px 18px; }
+            h1.article-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="/" class="nav-logo">&lt;<span>RA</span>/&gt;</a>
+        <div class="nav-actions">
+            <a href="/profiles/" class="back-link"><i class="fas fa-id-card"></i> Profiles</a>
+            <a href="/#projects" class="back-link"><i class="fas fa-arrow-left"></i> Portfolio</a>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <article class="article-card">
+            <img src="/assets/claimtrackr.jpg" alt="ClaimTrackr AI Insurance Claims Processing Dashboard and Architecture" class="hero-banner" width="900" height="500">
+            <div class="badge-pill"><i class="fas fa-brain"></i> Flagship AI &amp; RAG Project &middot; Team of 4</div>
+            <h1 class="article-title">ClaimTrackr — AI-Powered Automated Insurance Claims Processing System</h1>
+
+            <div class="meta-bar">
+                <span><i class="fas fa-user-cog"></i> Core AI &amp; Backend Developer (Md Rounaq Ali)</span>
+                <span><i class="far fa-calendar-alt"></i> November 2026</span>
+                <span><i class="fas fa-university"></i> B.Tech CSE Project @ NNRG (NNRESGI), Hyderabad</span>
+            </div>
+
+            <div class="cta-row">
+                <a href="https://github.com/md-rounaq-ali/AI-Powered-Automated-Insurance-Claims-Processing-System" target="_blank" rel="noopener" class="cta-btn cta-primary">
+                    <i class="fab fa-github"></i><span>View Source Code on GitHub</span>
+                </a>
+                <a href="/assets/resume.html" class="cta-btn cta-outline">
+                    <i class="fas fa-file-alt"></i><span>View ATS Resume</span>
+                </a>
+            </div>
+
+            <div class="metrics-strip">
+                <div class="metric-box"><span class="metric-num">&gt;99%</span><span class="metric-lbl">Latency Cut (14 Days &rarr; &lt;15s)</span></div>
+                <div class="metric-box"><span class="metric-num">100%</span><span class="metric-lbl">Policy Grounding (6 Benchmarks)</span></div>
+                <div class="metric-box"><span class="metric-num">768-dim</span><span class="metric-lbl">FAISS &amp; sqlite-vec Embeddings</span></div>
+                <div class="metric-box"><span class="metric-num">3-Tier</span><span class="metric-lbl">Multimodal OCR Pipeline</span></div>
+            </div>
+
+            <div class="content-body">
+                <h2>System Overview &amp; Engineering Role</h2>
+                <p>
+                    Manual insurance claims adjudication traditionally takes days to weeks due to cross-referencing policy exclusion clauses, validating unstructured claim PDFs or receipt images, and checking historical records for duplicates. Built with a 4-member engineering team at <strong>NNRG (NNRESGI), Hyderabad</strong>, <strong>ClaimTrackr</strong> automates end-to-end claim triage and verdict justification.
+                </p>
+                <div class="highlight-box">
+                    <strong>My Ownership (Core AI &amp; Backend):</strong> Designed the Policy Retrieval-Augmented Generation (RAG) engine, vector duplicate/exclusion fraud detector, multimodal OCR ingestion fallback, and real-time Server-Sent Events (SSE) adjudication pipeline.
+                </div>
+
+                <h2>Key Technical Architecture</h2>
+                <p>
+                    &bull; <strong>Zero-Hallucination Policy RAG Pipeline:</strong> Built with Python, Flask, LangChain, and FAISS 768-dimensional vector embeddings backed by an SQLite context cache, delivering verified clause-grounded adjudication at 100% structured accuracy across 6 test cases.<br>
+                    &bull; <strong>sqlite-vec Vector Fraud Engine:</strong> Computes semantic similarity at ingestion to flag claims exceeding 70% duplicate similarity or 75% semantic policy exclusion match before payout review.<br>
+                    &bull; <strong>Multimodal OCR &amp; Streaming Verdict API:</strong> Combines PyPDF2 native text extraction, Tesseract OCR fallback, and Ollama (<code>Llama 3.2-Vision</code>) image analysis streamed via SSE—cutting processing time from 14 days to under 15 seconds.
+                </p>
+            </div>
+
+            <div class="tags-row">
+                <span class="tag">Python &amp; Flask</span>
+                <span class="tag">LangChain RAG</span>
+                <span class="tag">Ollama Llama 3.2-Vision</span>
+                <span class="tag">FAISS Vector Search</span>
+                <span class="tag">sqlite-vec</span>
+                <span class="tag">Tesseract OCR</span>
+                <span class="tag">SSE Streaming</span>
+            </div>
+        </article>
+
+        <nav class="related-nav" aria-label="More projects and verified profiles">
+            <a href="/projects/nexbrief/" class="related-link">
+                <span class="related-kicker">Project &middot; Live Web App</span>
+                <span class="related-title">NexBrief — AI IT Newsletter &rarr;</span>
+            </a>
+            <a href="/projects/voxcalc/" class="related-link">
+                <span class="related-kicker">Project &middot; Flutter &amp; OCR</span>
+                <span class="related-title">VoxCalc — AI Calculator &rarr;</span>
+            </a>
+            <a href="/projects/fintrack/" class="related-link">
+                <span class="related-kicker">Project &middot; Flask &amp; MySQL</span>
+                <span class="related-title">FinTrack — Finance Tracker &rarr;</span>
+            </a>
+            <a href="/profiles/" class="related-link">
+                <span class="related-kicker">Directory &middot; Repos &amp; Blogs</span>
+                <span class="related-title">All Profiles, Articles &amp; Repos &rarr;</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="footer">
+        <span>&copy; 2026 Md Rounaq Ali. All rights reserved.</span>
+        <div class="footer-creator-search">
+            <span>Search Creator on Google:</span>
+            <a href="https://www.google.com/search?q=md+rounaq+ali" target="_blank" rel="noopener noreferrer" class="footer-google-pill">
+                <span>md rounaq ali</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+        </div>
+        <a href="/">Return to Home</a>
+    </footer>
+</body>
+</html>

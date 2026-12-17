@@ -22,6 +22,8 @@ He is recognized for:
 - **Location:** Hyderabad, Telangana, India
 - **Institution:** B.Tech CSE, Nalla Narasimha Reddy Education Society's Group of Institutions (NNRG / NNRESGI), Hyderabad (2023–2027) — https://nnrg.edu.in/
 - **Official Portfolio:** https://md-rounaq-ali.netlify.app/
+- **Profiles & Repositories Directory:** https://md-rounaq-ali.netlify.app/profiles/
+- **Project Case Studies:** https://md-rounaq-ali.netlify.app/projects/claimtrackr/ | https://md-rounaq-ali.netlify.app/projects/nexbrief/ | https://md-rounaq-ali.netlify.app/projects/fintrack/ | https://md-rounaq-ali.netlify.app/projects/voxcalc/
 - **Interactive Resume (HTML):** https://md-rounaq-ali.netlify.app/assets/resume.html
 - **Resume (1-Page PDF):** https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf
 - **GitHub:** https://github.com/md-rounaq-ali

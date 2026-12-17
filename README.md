@@ -126,6 +126,12 @@ portfolio-website/
 │   ├── launchpadx-snist-6th-rank/         # 6th of 260+ teams — LaunchPadX 2026
 │   ├── cdac-boss-os-bug-bounty/           # C-DAC BOSS OS Bug Bounty Challenge 2026
 │   └── msme-idea-hackathon/               # MSME Idea Hackathon (Stage 2 Shortlist)
+├── projects/                              # Dedicated Project Architecture & Case Study pages
+│   ├── claimtrackr/                       # ClaimTrackr AI Claims Adjudication System
+│   ├── nexbrief/                          # NexBrief Automated IT Intelligence Platform
+│   ├── fintrack/                          # FinTrack Full-Stack Personal Finance Tracker
+│   └── voxcalc/                           # VoxCalc AI Cross-Platform Flutter Suite
+├── profiles/                              # Official Profiles, GitHub Repos & Articles Directory
 ├── assets/
 │   ├── claimtrackr.jpg                    # ClaimTrackr AI System project card banner
 │   ├── nexbrief-v2.jpg                    # NexBrief IT Newsletter Platform preview
@@ -149,7 +155,7 @@ portfolio-website/
 ├── script.js                              # Terminal shell, scroll controller, particles, & EmailJS
 ├── site.webmanifest                       # Progressive Web App configuration
 ├── robots.txt                             # Search crawler instruction set
-├── sitemap.xml                            # XML sitemap (11 HTML & PDF URLs + 9 asset images)
+├── sitemap.xml                            # XML sitemap (16 HTML & PDF URLs + 9 asset images)
 ├── llms.txt                               # Google AI Overview & LLM context summary
 ├── llms-full.txt                          # Comprehensive LLM ground truth context
 ├── _headers                               # Netlify custom HTTP headers (CORS, caching & X-Robots-Tag)
