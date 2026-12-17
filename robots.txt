@@ -2,11 +2,27 @@
 User-agent: *
 Allow: /
 
-# Dedicated Googlebot Directives
+# Google Search & Image Crawlers
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# AI Answer Engines & Knowledge Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 # XML Sitemap Directive

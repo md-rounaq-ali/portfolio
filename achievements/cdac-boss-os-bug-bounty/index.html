@@ -15,6 +15,10 @@
     <meta property="og:description" content="Authorized security assessment of BOSS OS. Team Kernel Knights submitted 11 findings evaluated by the C-DAC jury.">
     <meta property="og:url" content="https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/">
     <meta property="og:image" content="https://md-rounaq-ali.netlify.app/assets/profile-pic.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="C-DAC BOSS OS Bug Bounty Challenge 2026 | Security Assessment">
+    <meta name="twitter:description" content="Authorized security assessment of BOSS OS. NNRG Hyderabad team Kernel Knights submitted 11 findings evaluated by C-DAC jury.">
+    <meta name="twitter:image" content="https://md-rounaq-ali.netlify.app/assets/profile-pic.png">
 
     <!-- Favicon Suite -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -22,7 +26,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="theme-color" content="#0a0e17">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Schema.org JSON-LD -->
@@ -31,18 +35,34 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "C-DAC BOSS OS Bug Bounty Challenge 2026",
-      "description": "PAN-India 36-hr authorized OS security assessment of BOSS OS. Team Kernel Knights submitted 11 vulnerability findings, all evaluated by C-DAC jury.",
+      "description": "PAN-India 36-hr authorized OS security assessment of BOSS OS. Team Kernel Knights from NNRG Hyderabad submitted 11 vulnerability findings, all evaluated by C-DAC jury.",
       "image": "https://md-rounaq-ali.netlify.app/assets/profile-pic.png",
       "author": {
         "@type": "Person",
         "name": "Md Rounaq Ali",
-        "url": "https://md-rounaq-ali.netlify.app/"
+        "alternateName": ["Mohammed Rounaq Ali", "Rounaq Ali"],
+        "url": "https://md-rounaq-ali.netlify.app/",
+        "email": "mailto:md.rounaqali@gmail.com",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Nalla Narasimha Reddy Education Society's Group of Institutions",
+          "alternateName": ["NNRG", "NNRESGI"],
+          "url": "https://nnrg.edu.in/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/md-rounaq-ali/",
+          "https://github.com/md-rounaq-ali",
+          "https://dev.to/mdrounaqali",
+          "https://md-rounaq-ali.hashnode.dev/"
+        ]
       },
       "publisher": {
         "@type": "Person",
-        "name": "Md Rounaq Ali"
+        "name": "Md Rounaq Ali",
+        "url": "https://md-rounaq-ali.netlify.app/"
       },
       "datePublished": "2026-07-08",
+      "dateModified": "2026-12-17",
       "mainEntityOfPage": "https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/"
     }
     </script>
@@ -157,6 +177,7 @@
             line-height: 1.3;
             background: linear-gradient(135deg, #ffffff 40%, #cbd5e1);
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .meta-bar {
@@ -253,6 +274,28 @@
         }
         .footer-google-arrow { transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1); flex-shrink: 0; }
         .footer-google-pill:hover .footer-google-arrow { transform: translate(2px, -2px); }
+        .related-nav {
+            margin-top: 28px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+        }
+        .related-link {
+            display: flex; flex-direction: column; gap: 4px;
+            padding: 16px 18px; border-radius: 12px;
+            background: var(--card-bg); border: 1px solid var(--card-border);
+            text-decoration: none; color: var(--text-primary);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .related-link:hover { transform: translateY(-3px); border-color: var(--accent-secondary); }
+        .related-kicker { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--accent-secondary); }
+        .related-title { font-size: 0.92rem; font-weight: 600; color: #f8fafc; }
+        @media (max-width: 600px) {
+            .nav { padding: 16px 18px; }
+            .main-container { padding: 0 16px; margin: 24px auto 40px; }
+            .article-card { padding: 24px 20px; }
+            h1.article-title { font-size: 1.55rem; }
+        }
 </style>
 </head>
 <body>
@@ -293,7 +336,7 @@
 
                 <h2>Team Submissions &amp; Evaluation</h2>
                 <p>
-                    Across the 36-hour sprint, team <strong>Kernel Knights identified and submitted 11 detailed vulnerability findings</strong> complete with steps to reproduce and proof-of-concept exploits:
+                    Across the 36-hour sprint, representing <strong>NNRG (NNRESGI), Hyderabad</strong>, team <strong>Kernel Knights identified and submitted 11 detailed vulnerability findings</strong> complete with steps to reproduce and proof-of-concept exploits:
                 </p>
                 <p>
                     &bull; <strong>11 of 11 Findings Formally Evaluated:</strong> Every submission was triaged and thoroughly reviewed by the official C-DAC jury.<br>
@@ -308,9 +351,29 @@
                 <span class="tag">BOSS OS Security</span>
                 <span class="tag">C-DAC Jury Verdict</span>
                 <span class="tag">Linux Kernel &amp; Auth</span>
+                <span class="tag">NNRG Hyderabad</span>
                 <span class="tag">Vulnerability Assessment</span>
             </div>
         </article>
+
+        <nav class="related-nav" aria-label="Related honors and portfolio pages">
+            <a href="/achievements/hackathonz-2026-1st-prize/" class="related-link">
+                <span class="related-kicker">1st Prize &middot; Web Dev</span>
+                <span class="related-title">HackathonZ 2026 — TruthLens AI &rarr;</span>
+            </a>
+            <a href="/achievements/launchpadx-snist-6th-rank/" class="related-link">
+                <span class="related-kicker">Honors &middot; 6th / 260+ Teams</span>
+                <span class="related-title">LaunchPadX 2026 — SNIST &amp; VetriaAI &rarr;</span>
+            </a>
+            <a href="/achievements/msme-idea-hackathon/" class="related-link">
+                <span class="related-kicker">Govt. of India &middot; Stage 2</span>
+                <span class="related-title">MSME Idea Hackathon Shortlist &rarr;</span>
+            </a>
+            <a href="/assets/resume.html" class="related-link">
+                <span class="related-kicker">ATS Resume &middot; 1-Page PDF</span>
+                <span class="related-title">View Mohammed Rounaq Ali Resume &rarr;</span>
+            </a>
+        </nav>
     </main>
 
     <footer class="footer">

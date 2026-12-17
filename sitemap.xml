@@ -5,7 +5,7 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-    <!-- Main Developer Portfolio Homepage -->
+    <!-- Main Developer Portfolio Homepage & All Showcase Images -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/</loc>
         <lastmod>2026-12-17</lastmod>
@@ -13,64 +13,120 @@
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
-            <image:title>Md Rounaq Ali - Software Engineer and AI Developer</image:title>
         </image:image>
         <image:image>
             <image:loc>https://md-rounaq-ali.netlify.app/assets/claimtrackr.jpg</image:loc>
-            <image:title>ClaimTrackr AI Insurance Claims Processing System</image:title>
         </image:image>
         <image:image>
             <image:loc>https://md-rounaq-ali.netlify.app/assets/nexbrief-v2.jpg</image:loc>
-            <image:title>NexBrief Automated Daily IT Intelligence Platform</image:title>
         </image:image>
         <image:image>
             <image:loc>https://md-rounaq-ali.netlify.app/assets/voxcalc.jpg</image:loc>
-            <image:title>VoxCalc AI Computational Suite</image:title>
         </image:image>
         <image:image>
             <image:loc>https://md-rounaq-ali.netlify.app/assets/fintrack.png</image:loc>
-            <image:title>FinTrack Personal Finance Tracker</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/block-crush.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/weather-v2.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/Infosys-logo.png</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/nptel-logo.png</image:loc>
         </image:image>
     </url>
 
-    <!-- Interactive & ATS Resume Page -->
+    <!-- Interactive & ATS Resume Webpage -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/assets/resume.html</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+        </image:image>
     </url>
 
     <!-- Sitelink 1: 1st Prize, Web Development — HackathonZ 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/hackathonz-2026-1st-prize/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+        </image:image>
     </url>
 
     <!-- Sitelink 2: SNIST Hackathon 6th Rank — LaunchPadX 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/launchpadx-snist-6th-rank/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+        </image:image>
     </url>
 
     <!-- Sitelink 3: C-DAC BOSS OS Bug Bounty Challenge 2026 -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+        </image:image>
     </url>
 
     <!-- Sitelink 4: MSME Idea Hackathon — Stage 2 Shortlist -->
     <url>
         <loc>https://md-rounaq-ali.netlify.app/achievements/msme-idea-hackathon/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://md-rounaq-ali.netlify.app/assets/profile-pic.png</image:loc>
+        </image:image>
+    </url>
+
+    <!-- Indexable 1-Page ATS Resume PDF -->
+    <url>
+        <loc>https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Indexable Verified Certificate PDFs -->
+    <url>
+        <loc>https://md-rounaq-ali.netlify.app/assets/JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.75</priority>
+    </url>
+    <url>
+        <loc>https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.75</priority>
+    </url>
+    <url>
+        <loc>https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.75</priority>
     </url>
 
 </urlset>

@@ -10,6 +10,14 @@
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
 
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
 /favicon.ico
   Cache-Control: public, max-age=604800
   Access-Control-Allow-Origin: *
@@ -24,6 +32,20 @@
 
 /assets/profile-pic.png
   Cache-Control: public, max-age=86400, must-revalidate
+  X-Robots-Tag: index, follow
+
+/assets/*.jpg
+  Cache-Control: public, max-age=86400, must-revalidate
+  X-Robots-Tag: index, follow
+
+/assets/*.png
+  Cache-Control: public, max-age=86400, must-revalidate
+  X-Robots-Tag: index, follow
+
+/assets/*.pdf
+  Cache-Control: public, max-age=86400, must-revalidate
+  Content-Disposition: inline
+  X-Robots-Tag: index, follow, max-snippet:-1
 
 /site.webmanifest
   Content-Type: application/manifest+json; charset=utf-8

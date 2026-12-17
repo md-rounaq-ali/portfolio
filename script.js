@@ -1,43 +1,6 @@
 /* ==================== Portfolio JS ==================== */
 
-// ---- Preloader (non-blocking fast reveal for users & crawlers) ----
-(function initPreloader() {
-    const hidePreloader = () => {
-        const preloader = document.getElementById('preloader');
-        if (preloader && !preloader.classList.contains('hidden')) {
-            preloader.classList.add('hidden');
-        }
-    };
-    document.addEventListener('DOMContentLoaded', () => setTimeout(hidePreloader, 120));
-    window.addEventListener('load', hidePreloader);
-    setTimeout(hidePreloader, 600);
-})();
-
 document.addEventListener('DOMContentLoaded', () => {
-
-    // ---- Custom Cursor (desktop fine pointers only) ----
-    const cursor = document.getElementById('customCursor');
-    const cursorDot = document.getElementById('customCursorDot');
-    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches && cursor && cursorDot) {
-        let cursorX = 0, cursorY = 0, dotX = 0, dotY = 0;
-
-        document.addEventListener('mousemove', (e) => {
-            cursorX = e.clientX; cursorY = e.clientY;
-            cursorDot.style.left = cursorX + 'px';
-            cursorDot.style.top = cursorY + 'px';
-        }, { passive: true });
-        (function animateCursor() {
-            dotX += (cursorX - dotX) * 0.12;
-            dotY += (cursorY - dotY) * 0.12;
-            cursor.style.left = dotX + 'px';
-            cursor.style.top = dotY + 'px';
-            requestAnimationFrame(animateCursor);
-        })();
-        document.querySelectorAll('a, button, .cert-card, .skill-tag, .contact-link-item').forEach(el => {
-            el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
-            el.addEventListener('mouseleave', () => cursor.classList.remove('hovering'));
-        });
-    }
     // ---- Theme Toggle ----
     const themeToggle = document.getElementById('themeToggle');
     const themeIcon = document.getElementById('themeIcon');
@@ -64,32 +27,37 @@ document.addEventListener('DOMContentLoaded', () => {
     // ---- Typing Effect ----
     const roles = [
         'Full-Stack & Mobile Developer',
-        'AI & LLM Backend Engineer',
+        'AI & LangChain RAG Engineer',
         'Flutter Application Specialist',
         'Hackathon Winner (1st Prize)',
-        'B.Tech CSE @ NNRESGI (2027)',
-        'Algorithmic Problem Solver'
+        'B.Tech CSE @ NNRG (2027)',
+        'Infosys Java Software Developer'
     ];
     const typedEl = document.getElementById('typedRole');
-    let roleIdx = 0, charIdx = 0, deleting = false;
+    let roleIdx = 0, charIdx = roles[0].length, deleting = true;
 
-    function typeRole() {
-        const current = roles[roleIdx];
-        typedEl.textContent = deleting
-            ? current.substring(0, charIdx--)
-            : current.substring(0, charIdx++);
+    if (typedEl) {
+        typedEl.textContent = roles[0];
+        function typeRole() {
+            const current = roles[roleIdx];
+            typedEl.textContent = deleting
+                ? current.substring(0, charIdx--)
+                : current.substring(0, charIdx++);
 
-        if (!deleting && charIdx > current.length) {
-            setTimeout(() => { deleting = true; typeRole(); }, 2000);
-            return;
+            if (!deleting && charIdx > current.length) {
+                charIdx = current.length;
+                setTimeout(() => { deleting = true; typeRole(); }, 2200);
+                return;
+            }
+            if (deleting && charIdx < 0) {
+                deleting = false;
+                charIdx = 0;
+                roleIdx = (roleIdx + 1) % roles.length;
+            }
+            setTimeout(typeRole, deleting ? 38 : 75);
         }
-        if (deleting && charIdx < 0) {
-            deleting = false;
-            roleIdx = (roleIdx + 1) % roles.length;
-        }
-        setTimeout(typeRole, deleting ? 40 : 80);
+        setTimeout(typeRole, 2200);
     }
-    typeRole();
 
     // ---- Navbar Scroll ----
     const navbar = document.getElementById('navbar');
@@ -102,9 +70,8 @@ document.addEventListener('DOMContentLoaded', () => {
         navbar.classList.toggle('scrolled', scrollY > 50);
         backToTop.classList.toggle('visible', scrollY > 400);
         
-        // Toggle FAB visibility (show after 200px)
-        if (fabResume) fabResume.style.opacity = scrollY > 200 ? '1' : '0';
-        if (fabResume) fabResume.style.pointerEvents = scrollY > 200 ? 'all' : 'none';
+        // Toggle FAB visibility (show cleanly once scrolled past hero)
+        if (fabResume) fabResume.classList.toggle('visible', scrollY > 240);
 
         // Parallax Effect for Project Images
         document.querySelectorAll('.parallax-img').forEach(img => {
@@ -129,6 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
 
     // ---- Mobile Nav Toggle ----
     const navToggle = document.getElementById('navToggle');
@@ -145,31 +113,36 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // ---- Scroll Animations ----
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry, i) => {
-            if (entry.isIntersecting) {
-                setTimeout(() => entry.target.classList.add('visible'), i * 50);
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.02, rootMargin: '0px 0px 40px 0px' });
-
-    document.querySelectorAll('.animate-on-scroll').forEach((el, i) => {
-        el.style.transitionDelay = `${(i % 4) * 60}ms`;
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight * 1.1) {
-            el.classList.add('visible');
-        } else {
-            observer.observe(el);
-        }
-    });
-    // Ensure sections never stay hidden for automated bots or no-scroll captures
-    setTimeout(() => {
+    // ---- Scroll Animations (non-blocking for crawlers & deep hash links) ----
+    const revealAll = () => {
         document.querySelectorAll('.animate-on-scroll:not(.visible)').forEach(el => {
             el.classList.add('visible');
         });
-    }, 500);
+    };
+    const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isReducedMotion && !window.location.hash && window.scrollY < 40 && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-anim');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('visible'), i * 35);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.02, rootMargin: '0px 0px 60px 0px' });
+
+        document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 1.15) {
+                el.classList.add('visible');
+            } else {
+                observer.observe(el);
+            }
+        });
+        setTimeout(revealAll, 350);
+    } else {
+        revealAll();
+    }
 
     // ---- Counter Animation ----
     const counterObserver = new IntersectionObserver((entries) => {
@@ -423,15 +396,27 @@ document.addEventListener('DOMContentLoaded', () => {
                 let reply = '';
                 if (cmdLower === 'help') {
                     reply = `<div class="terminal-line output-text">Available commands:<br>
-                             - <span class="highlight-cmd">about</span>: Brief summary about me.<br>
+                             - <span class="highlight-cmd">about</span>: Brief summary &amp; NNRG education details.<br>
                              - <span class="highlight-cmd">skills</span>: List of developer tools and tech stack.<br>
                              - <span class="highlight-cmd">projects</span>: Display my built projects &amp; case studies.<br>
                              - <span class="highlight-cmd">achievements</span>: National hackathons, 1st prize &amp; bug bounties.<br>
+                             - <span class="highlight-cmd">writing</span>: Technical articles on DEV Community &amp; Hashnode.<br>
+                             - <span class="highlight-cmd">nnrg</span>: Academic credentials at NNRG (NNRESGI), Hyderabad.<br>
                              - <span class="highlight-cmd">resume</span>: View interactive ATS resume &amp; download PDF/DOCX.<br>
                              - <span class="highlight-cmd">contact</span>: How to get in touch with me.<br>
                              - <span class="highlight-cmd">clear</span>: Clear this console screen.</div>`;
                 } else if (cmdLower === 'about') {
-                    reply = `<div class="terminal-line output-text">Hi, I'm Md Rounaq Ali! I am a B.Tech Computer Science student graduating in 2027. I specialize in building secure, high-performance web and mobile products. Passionate about problem-solving and software architecture.</div>`;
+                    reply = `<div class="terminal-line output-text">Hi, I'm Mohammed Rounaq Ali (Md Rounaq Ali)! I am a B.Tech CSE undergraduate at Nalla Narasimha Reddy Education Society's Group of Institutions (NNRG / NNRESGI), Hyderabad (Class of 2027), specializing in AI RAG backends, Flutter apps, and scalable web architectures.</div>`;
+                } else if (cmdLower === 'nnrg' || cmdLower === 'education') {
+                    reply = `<div class="terminal-line output-text"><strong>🎓 Academic Profile — NNRG (NNRESGI) Hyderabad:</strong><br>
+                             - Degree: B.Tech Computer Science &amp; Engineering (2023–2027)<br>
+                             - Institution: Nalla Narasimha Reddy Education Society's Group of Institutions (<a href="https://nnrg.edu.in/" target="_blank" style="color:#00cec9;text-decoration:underline;">nnrg.edu.in</a>)<br>
+                             - Certifications: Infosys Foundation Java Software Developer (Grade A, held at NNRG) &amp; 3x NPTEL Elite + Silver (Top 2% India in DBMS)</div>`;
+                } else if (cmdLower === 'writing' || cmdLower === 'articles' || cmdLower === 'blog') {
+                    reply = `<div class="terminal-line output-text"><strong>✍️ Technical Articles &amp; Developer Blogs:</strong><br>
+                             &bull; <a href="https://dev.to/mdrounaqali/how-i-built-nexbrief-an-automated-daily-it-newsletter-platform-for-engineering-students-3b57" target="_blank" style="color:#00cec9;text-decoration:underline;">How I Built NexBrief (DEV Community)</a><br>
+                             &bull; <a href="https://dev.to/mdrounaqali/how-i-built-voxcalc-an-ai-inspired-next-gen-calculator-with-flutter-google-ml-kit-voice-nlp-34kb" target="_blank" style="color:#00cec9;text-decoration:underline;">How I Built VoxCalc (DEV Community)</a><br>
+                             &bull; <a href="https://md-rounaq-ali.hashnode.dev/voxcalc-flutter-ai-calculator" target="_blank" style="color:#00cec9;text-decoration:underline;">VoxCalc — Flutter AI Calculator (Hashnode)</a></div>`;
                 } else if (cmdLower === 'skills') {
                     reply = `<div class="terminal-line output-text"><strong>Languages:</strong> Python, Java, C, Dart, SQL, HTML5, CSS3, JavaScript<br>
                              <strong>Frameworks &amp; Libraries:</strong> Flutter, Flask, Node.js, Express.js, LangChain, Chart.js, TailwindCSS<br>
@@ -463,7 +448,7 @@ document.addEventListener('DOMContentLoaded', () => {
                              &bull; <a href="assets/Mohammed_Rounaq_Ali_Resume.docx" download style="color: #00cec9; text-decoration: underline;">Download 1-Page Word DOCX</a></div>`;
                 } else if (cmdLower === 'contact') {
                     reply = `<div class="terminal-line output-text"><strong>Let's connect!</strong><br>
-                             - Email: tabrasali7@gmail.com<br>
+                             - Email: md.rounaqali@gmail.com<br>
                              - WhatsApp: +91 9030059421<br>
                              - Location: Hyderabad, India</div>`;
                 } else if (cmdLower === 'clear') {

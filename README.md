@@ -41,31 +41,28 @@
 
 ## ⚡ Core Engineering Feats
 
-This portfolio is built from scratch with zero framework bloat, prioritizing layout performance, accessible DOM semantics, and clean architectural organization.
+This portfolio is built from scratch with zero framework bloat, prioritizing Core Web Vitals, accessible DOM semantics, and unified Schema.org entity architecture.
 
 ### 1. 💻 In-Browser Terminal Emulator (with Linux Bash History Buffer)
 Instead of standard static bio descriptions, the portfolio hosts a fully functional browser command-line interface:
-* **Dynamic Keyboard Event Listener:** Intercepts `ArrowUp` and `ArrowDown` keystrokes using native Javascript event listeners.
-* **History Memory Buffer:** Stores previously entered commands in an in-memory array list. Pressing up/down cycles through previous inputs exactly like a native Linux bash terminal shell.
-* **HTML Sanitization Security:** All CLI commands undergo character escaping filters before rendering in the DOM, preventing Cross-Site Scripting (XSS) input vulnerabilities.
+* **Dynamic Keyboard Event Listener:** Intercepts `ArrowUp` and `ArrowDown` keystrokes using native JavaScript event listeners.
+* **History Memory Buffer:** Stores previously entered commands in an in-memory array list so pressing up/down cycles through previous inputs cleanly.
+* **HTML Sanitization Security:** All CLI commands undergo character escaping filters before rendering in the DOM, preventing Cross-Site Scripting (XSS) vulnerabilities.
 
 ### 2. 📄 Multi-Format ATS Resume Engine (HTML, 1-Page PDF & 1-Page DOCX)
-* **Recruiter-Standard Times New Roman Typography:** Classic serif resume (`16pt` header, `12pt` section headings, `10pt` body) with crisp monochrome black styling (`#000000`) and full-page A4 balance.
-* **Dual Download Channels:** Features instant one-click downloads for both **1-Page Vector PDF** (`Mohammed_Rounaq_Ali_Resume.pdf`) and **1-Page Word DOCX** (`Mohammed_Rounaq_Ali_Resume.docx`) built with semantic headings and native list formatting for high ATS scanner compatibility (ResumeGo, Jobscan, Taleo, Workday).
-* **Verified Metric & Skill Coverage:** Highlights quantified engineering impact (`>99%` adjudication latency reduction from `14 days` to `15s`, `100%` Pytest pass rate across `23` tests, `95%` OCR accuracy, `30%` tracking efficiency gain, `100+` subscribers) alongside targeted core and soft skills.
+* **Recruiter-Standard Times New Roman Typography:** Classic serif resume (`16pt` header, `12pt` section headings, `10pt` body) with monochrome black styling (`#000000`) and balanced 1-page A4 height.
+* **Dual Download Channels:** One-click downloads for both **1-Page Vector PDF** (`Mohammed_Rounaq_Ali_Resume.pdf`) and **1-Page Word DOCX** (`Mohammed_Rounaq_Ali_Resume.docx`) built with semantic headings and native lists for high ATS compatibility.
+* **Verified Credentials:** Includes the **Infosys Foundation – Java Software Developer (Grade A)** certification alongside **3x NPTEL Elite + Silver** certificates, national honors, and quantified metrics.
 
 ### 3. 📋 Recruiter Friction-Reduction Clipboard API
-* Integrated one-click copy triggers into contact sections (Email and Phone).
-* Triggers hardware-accelerated SVG icon updates and spawns self-destructing floating "Copied!" tooltips, lowering friction for quick contact.
+* One-click copy triggers into contact sections (`md.rounaqali@gmail.com` and `+919030059421`) with visual SVG check state transitions and floating `"Copied!"` feedback tooltips.
 
-### 4. 🤖 Invisible Rich-Snippet Structured SEO (JSON-LD)
-* Injected standard schema metadata objects inside the page `<head>` mapped to **Schema.org** structures (`WebSite`, `ProfilePage`, `Person`).
-* Explicitly states academic degree parameters (B.Tech CSE), geographical location (Hyderabad, India), core developer competencies, and project references.
-* Drastically improves organic crawler parsing, indexation hierarchy, and Google search queries match-making.
+### 4. 🤖 Unified Schema.org `@graph` Knowledge Graph & Indexability
+* Single interconnected **JSON-LD `@graph`** inside `<head>` linking `#person`, `#profilepage`, `#website`, `#nnrg` (**Nalla Narasimha Reddy Education Society's Group of Institutions / NNRG**), `#projects-list`, `#writing-list` (DEV Community & Hashnode articles), `#sitelinks`, `BreadcrumbList`, and verified `EducationalOccupationalCredential` entries.
+* Full XML + Image + PDF `sitemap.xml` (`11` canonical URLs + `9` images) backed by `robots.txt` and Netlify `_headers` (`X-Robots-Tag: index, follow` for assets and PDFs).
 
-### 5. ⚙️ Hardware-Accelerated Tech Ticker & Parallax Controls
-* Designed a continuous, infinite-loop technical icon marquee powered exclusively by GPU-accelerated CSS `transform: translate3d` transitions to prevent browser repaint/reflow lag.
-* Embedded smooth perspective parallax listeners that translate card layers relative to the viewport’s scroll boundaries for elegant UI depth.
+### 5. ⚙️ Hardware-Accelerated Tech Ticker & Executive Hero Showcase
+* Asymmetric hero showcase highlighting live impact metrics and above-the-fold portrait rendering (`fetchpriority="high"`), paired with an infinite CSS marquee (`transform: translate3d`) and dark/light theme persistence.
 
 ---
 
@@ -75,14 +72,16 @@ Below is a reference of the commands built directly into the CLI controller:
 
 | Command | Action | Output Description |
 |:---|:---|:---|
-| `help` | Lists Options | Renders a custom list of all available interactive commands |
-| `about` | Prints Bio | Displays graduation year, academic institution, and developer specialties |
-| `skills` | Renders Stack | Generates a structured list of core languages, frameworks, AI/ML, databases, and DevOps tools |
-| `projects` | Details Assets | Returns live links and tech stacks for *ClaimTrackr*, *NexBrief*, *VoxCalc*, *Block Crush*, *FinTrack*, and *Weather Intel* |
-| `achievements` | Displays Honors | Lists national hackathon victories, 1st prize awards, and C-DAC bug bounty assessment records |
-| `resume` | ATS Credentials | Direct links to interactive web resume and 1-click downloads for 1-Page PDF & DOCX |
-| `contact` | Prints Channels | Outlines instant direct communication channels (Email, WhatsApp, Location) |
-| `clear` | Clears Screen | Flushes DOM history inside the terminal card console |
+| `help` | Lists Options | Renders all available interactive commands |
+| `about` | Prints Bio | Displays NNRG (NNRESGI) B.Tech CSE track and software specialties |
+| `nnrg` | Academic Info | Prints verified NNRG (NNRESGI) Hyderabad degree & campus credentials |
+| `skills` | Renders Stack | Lists core languages, frameworks, AI/ML, databases, and DevOps tools |
+| `projects` | Details Assets | Returns highlights for *ClaimTrackr*, *NexBrief*, *VoxCalc*, *FinTrack*, *Block Crush*, and *Weather Intel* |
+| `achievements` | Displays Honors | Lists national hackathon victories, 1st prize awards, and C-DAC bug bounty records |
+| `writing` | Technical Blogs | Direct links to published articles on DEV Community & Hashnode |
+| `resume` | ATS Credentials | Links to interactive web resume and 1-page PDF & DOCX downloads |
+| `contact` | Prints Channels | Outlines direct contact details (`md.rounaqali@gmail.com`, WhatsApp, Hyderabad) |
+| `clear` | Clears Screen | Flushes terminal command history output |
 
 ---
 
@@ -150,10 +149,10 @@ portfolio-website/
 ├── script.js                              # Terminal shell, scroll controller, particles, & EmailJS
 ├── site.webmanifest                       # Progressive Web App configuration
 ├── robots.txt                             # Search crawler instruction set
-├── sitemap.xml                            # Search engine XML sitemap index (all 6 URLs)
+├── sitemap.xml                            # XML sitemap (11 HTML & PDF URLs + 9 asset images)
 ├── llms.txt                               # Google AI Overview & LLM context summary
 ├── llms-full.txt                          # Comprehensive LLM ground truth context
-├── _headers                               # Netlify custom HTTP headers (CORS & caching)
+├── _headers                               # Netlify custom HTTP headers (CORS, caching & X-Robots-Tag)
 └── README.md                              # Professional repository documentation
 ```
 
@@ -185,7 +184,10 @@ To clone, explore, and run this repository locally:
 * **Direct Resume (HTML):** [https://md-rounaq-ali.netlify.app/assets/resume.html](https://md-rounaq-ali.netlify.app/assets/resume.html)
 * **Direct PDF Resume:** [Mohammed_Rounaq_Ali_Resume.pdf](https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf)
 * **Direct Word (.docx) Resume:** [Mohammed_Rounaq_Ali_Resume.docx](https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.docx)
-* **Email:** [tabrasali7@gmail.com](mailto:tabrasali7@gmail.com)
+* **Infosys Java Certificate (PDF):** [JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf](https://md-rounaq-ali.netlify.app/assets/JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf)
+* **DEV Community:** [dev.to/mdrounaqali](https://dev.to/mdrounaqali)
+* **Hashnode Blog:** [md-rounaq-ali.hashnode.dev](https://md-rounaq-ali.hashnode.dev/)
+* **Email:** [md.rounaqali@gmail.com](mailto:md.rounaqali@gmail.com)
 * **LinkedIn:** [linkedin.com/in/md-rounaq-ali](https://www.linkedin.com/in/md-rounaq-ali/)
 * **GitHub:** [github.com/md-rounaq-ali](https://github.com/md-rounaq-ali)
 

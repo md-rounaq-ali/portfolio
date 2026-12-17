@@ -7,40 +7,48 @@
   "name": "Mohammed Rounaq Ali",
   "alternateName": ["Md Rounaq Ali", "Rounaq Ali", "Md. Rounaq Ali"],
   "jobTitle": "Computer Science Engineer, Flutter Developer & AI Systems Developer",
-  "description": "Md Rounaq Ali is a Computer Science Engineer, Full-Stack Developer, Mobile App Engineer (Flutter), and AI Specialist based in Hyderabad, Telangana, India. He builds production-grade software, AI-powered systems (ClaimTrackr), and cross-platform apps. 1st Prize winner at HackathonZ 2026, 6th of 260+ teams at LaunchPadX 2026, and ranked in Top 2% in India for NPTEL DBMS.",
-  "url": "https://md-rounaq-ali.netlify.app",
+  "description": "Md Rounaq Ali is a B.Tech CSE student at Nalla Narasimha Reddy Education Society's Group of Institutions (NNRG / NNRESGI), Hyderabad, specializing in Full-Stack development, Flutter apps, and AI RAG systems (ClaimTrackr). 1st Prize winner at HackathonZ 2026, 6th of 260+ teams at LaunchPadX 2026, Infosys Java Software Developer (Grade A), and Top 2% in India for NPTEL DBMS.",
+  "url": "https://md-rounaq-ali.netlify.app/",
+  "image": "https://md-rounaq-ali.netlify.app/assets/profile-pic.png",
+  "email": "mailto:md.rounaqali@gmail.com",
   "sameAs": [
     "https://github.com/md-rounaq-ali",
     "https://www.linkedin.com/in/md-rounaq-ali/",
-    "mailto:tabrasali7@gmail.com"
+    "https://dev.to/mdrounaqali",
+    "https://md-rounaq-ali.hashnode.dev/",
+    "https://nexbrief-news.onrender.com/",
+    "https://personal-finance-tracker-l1n2.onrender.com"
   ],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Hyderabad",
     "addressRegion": "Telangana",
-    "addressCountry": "India"
+    "addressCountry": "IN"
   },
   "alumniOf": {
     "@type": "CollegeOrUniversity",
-    "name": "Nalla Narasimha Reddy Education Society's Group of Institutions"
+    "name": "Nalla Narasimha Reddy Education Society's Group of Institutions",
+    "alternateName": ["NNRG", "NNRESGI", "Nalla Narasimha Reddy Group of Institutions"],
+    "url": "https://nnrg.edu.in/"
   },
   "knowsAbout": [
     "Computer Science Engineering",
     "Flutter Mobile Development (Android, iOS, Web)",
     "Python Full-Stack & Flask Web Framework",
+    "Node.js, Express.js & MongoDB Atlas",
     "AI & Retrieval-Augmented Generation (RAG)",
     "LangChain, Ollama & FAISS Vector Search",
     "sqlite-vec & Multimodal Document Ingestion",
     "RESTful API Integration & Server-Sent Events (SSE)",
     "Database Management Systems (MySQL, SQLite, 3NF)",
-    "Cyber Security, Packet Tracing & OWASP Top 10",
-    "Mobile Game Development & 60 FPS GPU Optimization"
+    "Cyber Security, Packet Tracing & OWASP Top 10"
   ],
   "award": [
     "1st Prize, Web Development — HackathonZ 2026 (Hack2Hire), Malla Reddy University",
     "6th Rank of 260+ Teams (1,200+ Participants) — LaunchPadX 2026, SNIST & VetriaAI",
     "11 Findings Evaluated — C-DAC BOSS OS Bug Bounty Challenge 2026",
     "Stage 2 National Shortlist — MSME Idea Hackathon, Ministry of MSME Govt of India",
+    "Infosys Foundation & ICT Academy — Java Software Developer (Grade A)",
     "NPTEL Elite + Silver Certification — Top 2% in India, DBMS (IIT Kharagpur)",
     "NPTEL Elite + Silver Certification — Programming in Java (88%, IIT Kharagpur)",
     "NPTEL Elite + Silver Certification — Python for Data Science (75%, IIT Madras)"
@@ -49,7 +57,7 @@
 ```
 
 ## Detailed Biography
-Mohammed Rounaq Ali (widely known as Md Rounaq Ali) is an Indian software engineer and computer science undergraduate at Nalla Narasimha Reddy Education Society's Group of Institutions (NNRESGI), Hyderabad. He has established a formidable engineering track record across full-stack development, mobile applications, and generative AI architectures.
+Mohammed Rounaq Ali (widely known as **Md Rounaq Ali**) is an Indian software engineer and B.Tech Computer Science and Engineering undergraduate at **Nalla Narasimha Reddy Education Society's Group of Institutions (NNRG / NNRESGI)**, Hyderabad ([https://nnrg.edu.in/](https://nnrg.edu.in/)). He builds high-reliability software systems spanning generative AI pipelines, full-stack Python/Node.js web apps, and cross-platform Flutter applications.
 
 ### Major Production Deployments & Software Architecture
 1. **ClaimTrackr — AI-Powered Automated Insurance Claims Processing System**
@@ -57,56 +65,62 @@ Mohammed Rounaq Ali (widely known as Md Rounaq Ali) is an Indian software engine
    - **Role:** Core AI & Backend Developer (Team of 4)
    - **Tech Stack:** Python, Flask, Ollama (Llama 3.2, Llama 3.2-Vision), LangChain, FAISS, sqlite-vec, PyPDF2, Tesseract OCR, TailwindCSS, SQLite.
    - **Key Architectural Contributions:**
-     - Architected the Policy RAG pipeline using LangChain and FAISS 768-dim vector embeddings with an SQLite context cache, eliminating hallucinations across 100% of adjudication test cases.
-     - Engineered a multi-factor vector duplicate detection engine using `sqlite-vec` (>70% duplicate threshold, >75% semantic policy exclusion matching).
-     - Built an SSE streaming API cutting adjudication latency from 3–14 days to under 15 seconds per claim (>99% reduction).
-     - Implemented multimodal document OCR fallback (PyPDF2 + Tesseract + Llama 3.2-Vision), achieving 100% correct adjudication across 6 benchmark cases.
+     - Architected the Policy RAG pipeline using LangChain and FAISS 768-dim vector embeddings with an SQLite context cache, ensuring structured grounding at 100% accuracy across 6 test benchmarks.
+     - Engineered a `sqlite-vec` duplicate and exclusion detection engine flagging >70% duplicate and >75% semantic policy exclusion similarity matches at ingestion.
+     - Built an SSE streaming workflow reducing adjudication latency by >99% from 14 days to under 15 seconds.
 
 2. **NexBrief — Automated Daily IT Intelligence Newsletter Platform**
    - **Live Platform:** https://nexbrief-news.onrender.com/
    - **GitHub:** https://github.com/md-rounaq-ali/nexbrief-daily-it-intelligence-platform
+   - **DEV Article:** https://dev.to/mdrounaqali/how-i-built-nexbrief-an-automated-daily-it-newsletter-platform-for-engineering-students-3b57
    - **Tech Stack:** Node.js, Express.js, MongoDB Atlas, Google Gemini API, JWT, node-cron, Brevo HTTPS API, Web Push (PWA).
-   - **Overview:** Automated daily IT and AI intelligence newsletter curating 60% India and 40% Global tech news at 7:00 AM IST for 100+ subscribers with 7-day deduplication, 6-digit OTP verification, VAPID Web Push, and SEO JSON-LD archives.
+   - **Overview:** Automated daily 7:00 AM IST news intelligence platform serving 100+ subscribers with 60% India / 40% Global tech coverage, 7-day deduplication, 6-digit OTP verification, VAPID Web Push, and SEO JSON-LD archives.
 
-3. **VoxCalc — AI-Inspired Computational Suite**
+3. **VoxCalc — AI-Powered Cross-Platform Computation Suite**
    - **Live Demo:** https://md-rounaq-ali.github.io/VoxCalc/
    - **GitHub:** https://github.com/md-rounaq-ali/VoxCalc
-   - **Overview:** Flutter mathematical computation suite featuring dynamic voice NLP computation, live camera formula scanning via Google ML Kit OCR (95% accuracy), and interactive coordinate graphing running at 60 FPS across Android, iOS, and Web.
+   - **DEV Article:** https://dev.to/mdrounaqali/how-i-built-voxcalc-an-ai-inspired-next-gen-calculator-with-flutter-google-ml-kit-voice-nlp-34kb
+   - **Hashnode Article:** https://md-rounaq-ali.hashnode.dev/voxcalc-flutter-ai-calculator
+   - **Overview:** Clean Architecture Flutter computation suite featuring voice NLP parsing, Google ML Kit OCR scanning (95% accuracy), interactive 2D graphing canvas, offline Hive persistence (PDF/CSV export), and 156 live global currencies.
 
-4. **Block Crush — High-Performance Mobile Puzzle Game**
-   - **Live Demo:** https://md-rounaq-ali.github.io/block-crush-game/
-   - **GitHub:** https://github.com/md-rounaq-ali/block-crush-game
-   - **Overview:** Achieves sustained 60 FPS on low-end 2GB RAM devices via RepaintBoundary widget isolation, Provider reactive state management, and Lottie animations, cutting frame drops by 80%.
-
-5. **FinTrack — Full-Stack Personal Finance Tracker**
+4. **FinTrack — Full-Stack Personal Finance Tracker**
    - **Live Platform:** https://personal-finance-tracker-l1n2.onrender.com
    - **GitHub:** https://github.com/md-rounaq-ali/personal-finance-tracker
-   - **Overview:** Python Flask, SQLAlchemy, and MySQL 8.0 full-stack finance app across 6 normalized models (Decimal precision), Chart.js analytics improving tracking efficiency by 30%, email OTP auth, CSRF/IDOR guards, Docker, and 23/23 passing Pytest tests.
+   - **Overview:** Python Flask, SQLAlchemy, and MySQL 8.0 finance system across 6 normalized models (Decimal precision), Chart.js analytics improving tracking efficiency by 30%, email OTP auth, CSRF/IDOR guards, Docker, and 23/23 passing Pytest tests.
+
+5. **Block Crush — High-Performance Mobile Puzzle Game**
+   - **Live Demo:** https://md-rounaq-ali.github.io/block-crush-game/
+   - **GitHub:** https://github.com/md-rounaq-ali/block-crush-game
+   - **Overview:** Achieves sustained 60+ FPS on low-end devices via `RepaintBoundary` widget isolation, Provider reactive state management, and Lottie animations.
 
 6. **Weather Intel — Real-Time Weather Application**
    - **Live Demo:** https://md-rounaq-ali.github.io/weather-app/
    - **GitHub:** https://github.com/md-rounaq-ali/weather-app
-   - **Overview:** Flutter weather intelligence client with debounced OpenWeather REST API logic reducing network payload by 15%.
+   - **Overview:** Flutter weather intelligence client integrating REST API forecasts with debounced search logic reducing network overhead by 15%.
 
-### Verified National Honors & Hackathon Records
-1. **1st Prize, Web Development — HackathonZ 2026 (Hack2Hire)**
-   - **Organization:** Malla Reddy University, Hyderabad (July 17–18, 2026)
-   - **Achievement:** 1st in Web Development category at a 24-hour national hackathon with team Kernel Knights. Built TruthLens AI (news verification and bias detection platform).
-2. **6th Rank of 260+ Teams — LaunchPadX 2026**
-   - **Organization:** Sreenidhi Institute of Science and Technology (SNIST) with VetriaAI (August 22–23, 2026)
-   - **Achievement:** Top 2.3% nationally among 1,200+ participants. Built Life Admin AI (autonomous multi-app productivity agent using Model Context Protocol).
-3. **C-DAC BOSS OS Bug Bounty Challenge 2026**
-   - **Organization:** Centre for Development of Advanced Computing (C-DAC) (July 7–8, 2026)
-   - **Achievement:** PAN-India 36-hour security assessment of India's indigenous BOSS OS. Team submitted 11 findings across kernel, authentication, and package manager layers, all evaluated by the C-DAC jury.
-4. **MSME Idea Hackathon — Stage 2 Shortlist**
-   - **Organization:** Ministry of Micro, Small & Medium Enterprises, Govt. of India (August 2026)
-   - **Achievement:** Selected for national Stage 2 incubation evaluation among thousands of nationwide proposals.
+### Technical Writing & Developer Profiles
+- **DEV Community:** https://dev.to/mdrounaqali
+  - *How I Built NexBrief*: https://dev.to/mdrounaqali/how-i-built-nexbrief-an-automated-daily-it-newsletter-platform-for-engineering-students-3b57
+  - *How I Built VoxCalc*: https://dev.to/mdrounaqali/how-i-built-voxcalc-an-ai-inspired-next-gen-calculator-with-flutter-google-ml-kit-voice-nlp-34kb
+- **Hashnode:** https://md-rounaq-ali.hashnode.dev/
+  - *VoxCalc — Flutter AI Calculator*: https://md-rounaq-ali.hashnode.dev/voxcalc-flutter-ai-calculator
 
-### Academic Credentials & Certifications
-- **B.Tech, Computer Science and Engineering** | 2023–2027 | Nalla Narasimha Reddy Education Society's Group of Institutions (NNRESGI), Hyderabad.
-- **Intermediate (Class 12, MPC Stream) — Grade A** | 2021–2023 | Deccan's New Chaitanya Junior College, Hyderabad.
+### Verified National Honors & Case Studies
+1. **1st Prize, Web Development — HackathonZ 2026 (Hack2Hire):** https://md-rounaq-ali.netlify.app/achievements/hackathonz-2026-1st-prize/
+   - Malla Reddy University, Hyderabad (Jul 17–18, 2026). Built *TruthLens AI* with NNRG team Kernel Knights (5 members).
+2. **6th Rank of 260+ Teams — LaunchPadX 2026:** https://md-rounaq-ali.netlify.app/achievements/launchpadx-snist-6th-rank/
+   - SNIST & VetriaAI (Aug 22–23, 2026). Top 2.3% among 1,200+ participants. Built *Life Admin AI* using Model Context Protocol (MCP).
+3. **C-DAC BOSS OS Bug Bounty Challenge 2026:** https://md-rounaq-ali.netlify.app/achievements/cdac-boss-os-bug-bounty/
+   - C-DAC PAN-India 36-hour security assessment of BOSS OS (Jul 7–8, 2026). Submitted 11 vulnerability findings, all evaluated by jury.
+4. **MSME Idea Hackathon — Stage 2 Shortlist:** https://md-rounaq-ali.netlify.app/achievements/msme-idea-hackathon/
+   - Ministry of MSME, Govt. of India (Aug 2026).
+
+### Academic Credentials & Direct Certificates (PDF)
+- **B.Tech, Computer Science and Engineering** | 2023–2027 (Expected) | Nalla Narasimha Reddy Education Society's Group of Institutions (NNRG / NNRESGI), Hyderabad.
+- **Intermediate (Class 12, MPC) — Grade A** | 2021–2023 | Deccan's New Chaitanya Junior College, Hyderabad.
 - **Secondary School Certificate (Class 10) — Grade O** | 2020–2021 | Shakuntala Grammar High School, Hyderabad.
-- **Infosys Foundation & ICT Academy — Java Software Developer** | Nov–Dec 2026 | Grade A | C.No: G-2026-G6417-0011.
-- **NPTEL Database Management Systems** | Jul–Sep 2025 | Elite + Silver · Ranked in Top 2% in India | IIT Kharagpur.
-- **NPTEL Programming in Java** | Jul–Oct 2026 | Elite + Silver · 88% | IIT Kharagpur.
-- **NPTEL Python for Data Science** | Jan–Feb 2026 | Elite + Silver · 75% | IIT Madras.
+- **Infosys Foundation & ICT Academy — Java Software Developer** (`Nov–Dec 2026`, `Grade A`, C.No: `G-2026-G6417-0011`): https://md-rounaq-ali.netlify.app/assets/JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf
+- **NPTEL Programming in Java** (`Jul–Oct 2026`, `88% Elite + Silver`, IIT Kharagpur): https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf
+- **NPTEL Python for Data Science** (`Jan–Feb 2026`, `75% Elite + Silver`, IIT Madras): https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf
+- **NPTEL Database Management Systems** (`Jul–Sep 2025`, `78% Elite + Silver · Top 2% in India`, IIT Kharagpur): https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf
+- **Resume (HTML / PDF / DOCX):** https://md-rounaq-ali.netlify.app/assets/resume.html | https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf
