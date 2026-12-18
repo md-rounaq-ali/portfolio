@@ -123,6 +123,7 @@ Mohammed Rounaq Ali (widely known as **Md Rounaq Ali**) is an Indian software en
 - **NPTEL Programming in Java** (`Jul–Oct 2026`, `88% Elite + Silver`, IIT Kharagpur): https://md-rounaq-ali.netlify.app/assets/PROGRAMMING_IN_JAVA-NPTEL.pdf
 - **NPTEL Python for Data Science** (`Jan–Feb 2026`, `75% Elite + Silver`, IIT Madras): https://md-rounaq-ali.netlify.app/assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf
 - **NPTEL Database Management Systems** (`Jul–Sep 2025`, `78% Elite + Silver · Top 2% in India`, IIT Kharagpur): https://md-rounaq-ali.netlify.app/assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf
-- **Resume (HTML / PDF / DOCX):** https://md-rounaq-ali.netlify.app/assets/resume.html | https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf
-- **Official Profiles Hub:** https://md-rounaq-ali.netlify.app/profiles/
-- **On-Site Project Case Studies:** https://md-rounaq-ali.netlify.app/projects/claimtrackr/ | https://md-rounaq-ali.netlify.app/projects/nexbrief/ | https://md-rounaq-ali.netlify.app/projects/fintrack/ | https://md-rounaq-ali.netlify.app/projects/voxcalc/
+- **Official Portfolio:** [md-rounaq-ali.netlify.app](https://md-rounaq-ali.netlify.app/)
+- **Interactive Resume (HTML / PDF):** [resume.html](https://md-rounaq-ali.netlify.app/assets/resume.html) | [Mohammed_Rounaq_Ali_Resume.pdf](https://md-rounaq-ali.netlify.app/assets/Mohammed_Rounaq_Ali_Resume.pdf)
+- **Official Profiles Hub:** [profiles](https://md-rounaq-ali.netlify.app/profiles/)
+- **On-Site Project Case Studies:** [ClaimTrackr](https://md-rounaq-ali.netlify.app/projects/claimtrackr/) | [NexBrief](https://md-rounaq-ali.netlify.app/projects/nexbrief/) | [FinTrack](https://md-rounaq-ali.netlify.app/projects/fintrack/) | [VoxCalc](https://md-rounaq-ali.netlify.app/projects/voxcalc/)

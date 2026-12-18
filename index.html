@@ -19,15 +19,6 @@
     <meta name="llm-index" content="/llms.txt">
     <meta name="creator" content="Mohammed Rounaq Ali">
     <meta name="google-site-verification" content="WbxisQQmu7rTSfh2IwgQJePnQvabC5nvxczIs7zZeoA" />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7YK2NP4NKW"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-7YK2NP4NKW');
-    </script>
     <!-- Open Graph / Social Preview -->
     <meta property="og:type" content="profile">
     <meta property="profile:first_name" content="Mohammed Rounaq">
@@ -49,13 +40,6 @@
     <meta name="twitter:description"
         content="B.Tech CSE @ NNRG Hyderabad building AI RAG systems, Flutter apps &amp; Python/Node.js backends.">
     <meta name="twitter:image" content="https://md-rounaq-ali.netlify.app/assets/profile-pic.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Favicon & Search Engine Brand Icons (Google Search Compliant) -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
@@ -67,9 +51,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#6c5ce7">
-    <link rel="preload" href="assets/profile-pic.png" as="image" fetchpriority="high">
-    <link rel="stylesheet" href="style.css">
-    <noscript><style>.animate-on-scroll{opacity:1!important;transform:none!important}</style></noscript>
+    <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" as="image" type="image/webp" imagesrcset="assets/profile-pic-180.webp 180w, assets/profile-pic-280.webp 280w, assets/profile-pic-440.webp 440w" imagesizes="(max-width: 480px) 142px, 172px" fetchpriority="high">
+    <link rel="stylesheet" href="style.min.css">
 
     <!-- Unified Schema.org @graph Knowledge Graph (Person, ProfilePage, WebSite, NNRG Alumni, Projects, Articles, Sitelinks) -->
     <script type="application/ld+json">
@@ -118,7 +102,7 @@
           "breadcrumb": { "@id": "https://md-rounaq-ali.netlify.app/#breadcrumbs" },
           "inLanguage": "en-IN",
           "dateCreated": "2026-01-01T00:00:00+05:30",
-          "dateModified": "2026-12-18T00:00:00+05:30"
+          "dateModified": "2026-12-18T23:15:00+05:30"
         },
         {
           "@type": "Person",
@@ -375,6 +359,7 @@
 </head>
 
 <body>
+    <svg class="svg-defs" aria-hidden="true"><defs><linearGradient id="tickerGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6c5ce7"/><stop offset="100%" stop-color="#00cec9"/></linearGradient></defs></svg>
     <!-- Cursor Glow Effect -->
     <div class="cursor-glow" id="cursorGlow"></div>
 
@@ -398,7 +383,7 @@
                     <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
                 </ul>
                 <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
-                    <i class="fas fa-moon" id="themeIcon"></i>
+                    <svg class="svg-icon" id="themeIcon" aria-hidden="true"><use href="/assets/icons.svg#fas-moon"/></svg>
                 </button>
                 <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
                     <span></span>
@@ -432,15 +417,15 @@
                 <div class="hero-cta">
                     <a href="assets/resume.html" target="_blank" class="btn btn-primary" id="heroResumeBtn">
                         <span>View Resume</span>
-                        <i class="fas fa-file-alt"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg>
                     </a>
                     <a href="#projects" class="btn btn-outline" id="heroProjectsBtn">
                         <span>Explore Projects</span>
-                        <i class="fas fa-code"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-code"/></svg>
                     </a>
                     <a href="#contact" class="btn btn-outline" id="heroContactBtn">
                         <span>Get In Touch</span>
-                        <i class="fas fa-envelope"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-envelope"/></svg>
                     </a>
                 </div>
 
@@ -451,32 +436,37 @@
 
                 <div class="hero-social-strip" aria-label="Developer profiles">
                     <a href="https://github.com/md-rounaq-ali" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fab fa-github"></i><span>GitHub</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg><span>GitHub</span>
                     </a>
                     <a href="https://www.linkedin.com/in/md-rounaq-ali/" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fab fa-linkedin-in"></i><span>LinkedIn</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-linkedin-in"/></svg><span>LinkedIn</span>
                     </a>
                     <a href="https://dev.to/mdrounaqali" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fab fa-dev"></i><span>DEV Community</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg><span>DEV Community</span>
                     </a>
                     <a href="https://md-rounaq-ali.hashnode.dev/" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fas fa-pen-nib"></i><span>Hashnode</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-pen-nib"/></svg><span>Hashnode</span>
                     </a>
                     <a href="/profiles/" class="hero-social-chip">
-                        <i class="fas fa-link"></i><span>All Links</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-link"/></svg><span>All Links</span>
                     </a>
                 </div>
             </div>
 
             <aside class="hero-showcase">
                 <div class="hero-avatar-frame">
-                    <img src="assets/profile-pic.png"
-                        alt="Md Rounaq Ali (Mohammed Rounaq Ali) - Full-Stack, Flutter and AI Software Developer, B.Tech CSE student at NNRG (NNRESGI) Hyderabad"
-                        id="heroProfileImage" width="220" height="220" loading="eager" fetchpriority="high" decoding="async">
+                    <picture>
+                        <source type="image/webp"
+                            srcset="assets/profile-pic-180.webp 180w, assets/profile-pic-280.webp 280w, assets/profile-pic-440.webp 440w"
+                            sizes="(max-width: 480px) 142px, 172px">
+                        <img src="assets/profile-pic.png"
+                            alt="Md Rounaq Ali (Mohammed Rounaq Ali) - Full-Stack, Flutter and AI Software Developer, B.Tech CSE student at NNRG (NNRESGI) Hyderabad"
+                            id="heroProfileImage" width="220" height="220" loading="eager" fetchpriority="high" decoding="async">
+                    </picture>
                 </div>
                 <h2 class="hero-card-name">Mohammed Rounaq Ali</h2>
                 <p class="hero-card-college">
-                    <i class="fas fa-graduation-cap"></i>
+                    <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-graduation-cap"/></svg>
                     <span>B.Tech CSE &middot; NNRG / NNRESGI (2023&ndash;2027)</span>
                 </p>
                 <div class="hero-metrics">
@@ -512,7 +502,7 @@
             <div class="about-grid">
                 <div class="academic-card glass-card animate-on-scroll">
                     <div class="academic-card-header">
-                        <div class="academic-icon"><i class="fas fa-university"></i></div>
+                        <div class="academic-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-university"/></svg></div>
                         <div>
                             <h3>Education &amp; NNRG Profile</h3>
                             <p>Verified Academic &amp; Training Credentials</p>
@@ -567,19 +557,19 @@
                     </p>
                     <div class="about-details">
                         <div class="detail-item">
-                            <i class="fas fa-map-marker-alt"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-map-marker-alt"/></svg>
                             <span>Hyderabad, Telangana, India</span>
                         </div>
                         <div class="detail-item">
-                            <i class="fas fa-graduation-cap"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-graduation-cap"/></svg>
                             <span>B.Tech CSE &middot; NNRG / NNRESGI</span>
                         </div>
                         <div class="detail-item">
-                            <i class="fas fa-language"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-language"/></svg>
                             <span>English, Hindi, Telugu, Urdu</span>
                         </div>
                         <div class="detail-item">
-                            <i class="fas fa-award"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-award"/></svg>
                             <span>Infosys Java &amp; 3x NPTEL Silver</span>
                         </div>
                     </div>
@@ -587,24 +577,24 @@
                         <a href="https://www.linkedin.com/in/md-rounaq-ali/" target="_blank" rel="noopener"
                             class="btn btn-primary" id="aboutLinkedinBtn">
                             <span>View LinkedIn</span>
-                            <i class="fab fa-linkedin"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-linkedin"/></svg>
                         </a>
                         <a href="https://github.com/md-rounaq-ali" target="_blank" rel="noopener" class="btn btn-outline"
                             id="aboutGithubBtn">
                             <span>GitHub</span>
-                            <i class="fab fa-github"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg>
                         </a>
                         <a href="assets/Mohammed_Rounaq_Ali_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"
                             id="aboutResumePdfBtn">
                             <span>Resume PDF</span>
-                            <i class="fas fa-file-pdf"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg>
                         </a>
                     </div>
                 </div>
             </div>
 
             <!-- Interactive Developer Terminal -->
-            <div class="about-terminal-container animate-on-scroll" style="margin-top: 50px;">
+            <div class="about-terminal-container animate-on-scroll">
                 <div class="terminal-card glass-card">
                     <div class="terminal-header">
                         <div class="terminal-buttons">
@@ -614,7 +604,7 @@
                         </div>
                         <div class="terminal-title">guest@rounaq-dev: ~</div>
                     </div>
-                    <div class="terminal-body" onclick="document.getElementById('terminalInput').focus()">
+                    <div class="terminal-body">
                         <div class="terminal-line">Welcome to Rounaq's Developer Shell [Version 1.0.0]</div>
                         <div class="terminal-line">Type <span class="highlight-cmd">'help'</span> for a list of
                             available commands.</div>
@@ -632,31 +622,31 @@
         <!-- Tech Ticker -->
         <div class="tech-ticker-wrap animate-on-scroll">
             <div class="tech-ticker">
-                <div class="ticker-item"><i class="fab fa-python"></i> <span>Python</span></div>
-                <div class="ticker-item"><i class="fab fa-java"></i> <span>Java</span></div>
-                <div class="ticker-item"><i class="fas fa-mobile-alt"></i> <span>Flutter</span></div>
-                <div class="ticker-item"><i class="fab fa-node-js"></i> <span>Node.js</span></div>
-                <div class="ticker-item"><i class="fas fa-database"></i> <span>MySQL</span></div>
-                <div class="ticker-item"><i class="fas fa-leaf"></i> <span>MongoDB</span></div>
-                <div class="ticker-item"><i class="fab fa-docker"></i> <span>Docker</span></div>
-                <div class="ticker-item"><i class="fab fa-git-alt"></i> <span>Git</span></div>
-                <div class="ticker-item"><i class="fab fa-github"></i> <span>GitHub</span></div>
-                <div class="ticker-item"><i class="fab fa-js"></i> <span>JavaScript</span></div>
-                <div class="ticker-item"><i class="fab fa-html5"></i> <span>HTML5</span></div>
-                <div class="ticker-item"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-python"/></svg> <span>Python</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-java"/></svg> <span>Java</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-mobile-alt"/></svg> <span>Flutter</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-node-js"/></svg> <span>Node.js</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg> <span>MySQL</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-leaf"/></svg> <span>MongoDB</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-docker"/></svg> <span>Docker</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-git-alt"/></svg> <span>Git</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> <span>GitHub</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-js"/></svg> <span>JavaScript</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-html5"/></svg> <span>HTML5</span></div>
+                <div class="ticker-item"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-css3-alt"/></svg> <span>CSS3</span></div>
                 <!-- Duplicate exact sequence for seamless 50% loop -->
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-python"></i> <span>Python</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-java"></i> <span>Java</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fas fa-mobile-alt"></i> <span>Flutter</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-node-js"></i> <span>Node.js</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fas fa-database"></i> <span>MySQL</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fas fa-leaf"></i> <span>MongoDB</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-docker"></i> <span>Docker</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-git-alt"></i> <span>Git</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-github"></i> <span>GitHub</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-js"></i> <span>JavaScript</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-html5"></i> <span>HTML5</span></div>
-                <div class="ticker-item" aria-hidden="true"><i class="fab fa-css3-alt"></i> <span>CSS3</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-python"/></svg> <span>Python</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-java"/></svg> <span>Java</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-mobile-alt"/></svg> <span>Flutter</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-node-js"/></svg> <span>Node.js</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg> <span>MySQL</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-leaf"/></svg> <span>MongoDB</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-docker"/></svg> <span>Docker</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-git-alt"/></svg> <span>Git</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> <span>GitHub</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-js"/></svg> <span>JavaScript</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-html5"/></svg> <span>HTML5</span></div>
+                <div class="ticker-item" aria-hidden="true"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-css3-alt"/></svg> <span>CSS3</span></div>
             </div>
         </div>
     </section>
@@ -673,106 +663,106 @@
                 <!-- 1. Programming Languages -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-code"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-code"/></svg></div>
                         <h3>Languages</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
-                        <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
-                        <span class="skill-tag"><i class="fas fa-code"></i> C</span>
-                        <span class="skill-tag"><i class="fas fa-bullseye"></i> Dart</span>
-                        <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
-                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5 &amp; CSS3</span>
-                        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-python"/></svg> Python</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-java"/></svg> Java</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-code"/></svg> C</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-bullseye"/></svg> Dart</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg> SQL</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-html5"/></svg> HTML5 &amp; CSS3</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-js"/></svg> JavaScript</span>
                     </div>
                 </div>
 
                 <!-- 2. AI, LLMs & Machine Learning -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-brain"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-brain"/></svg></div>
                         <h3>AI &amp; Machine Learning</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fas fa-network-wired"></i> LangChain</span>
-                        <span class="skill-tag"><i class="fas fa-project-diagram"></i> RAG Architecture</span>
-                        <span class="skill-tag"><i class="fas fa-vector-square"></i> FAISS Vector Search</span>
-                        <span class="skill-tag"><i class="fas fa-robot"></i> Ollama (Llama 3.2)</span>
-                        <span class="skill-tag"><i class="fas fa-wand-magic-sparkles"></i> Google Gemini API</span>
-                        <span class="skill-tag"><i class="fas fa-cubes"></i> sqlite-vec</span>
-                        <span class="skill-tag"><i class="fas fa-eye"></i> Google ML Kit</span>
-                        <span class="skill-tag"><i class="fas fa-file-alt"></i> Tesseract OCR</span>
-                        <span class="skill-tag"><i class="fas fa-microchip"></i> NLP &amp; Context Caching</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-network-wired"/></svg> LangChain</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-project-diagram"/></svg> RAG Architecture</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-vector-square"/></svg> FAISS Vector Search</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-robot"/></svg> Ollama (Llama 3.2)</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-wand-magic-sparkles"/></svg> Google Gemini API</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-cubes"/></svg> sqlite-vec</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-eye"/></svg> Google ML Kit</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg> Tesseract OCR</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-microchip"/></svg> NLP &amp; Context Caching</span>
                     </div>
                 </div>
 
                 <!-- 3. Frameworks & Backend -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-layer-group"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-layer-group"/></svg></div>
                         <h3>Frameworks &amp; Backend</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Flutter</span>
-                        <span class="skill-tag"><i class="fas fa-pepper-hot"></i> Flask</span>
-                        <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
-                        <span class="skill-tag"><i class="fas fa-server"></i> Express.js</span>
-                        <span class="skill-tag"><i class="fas fa-exchange-alt"></i> RESTful APIs</span>
-                        <span class="skill-tag"><i class="fas fa-bolt"></i> Server-Sent Events (SSE)</span>
-                        <span class="skill-tag"><i class="fas fa-chart-bar"></i> Chart.js</span>
-                        <span class="skill-tag"><i class="fab fa-css3-alt"></i> TailwindCSS</span>
-                        <span class="skill-tag"><i class="fas fa-cubes"></i> Provider State Mgmt</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-mobile-alt"/></svg> Flutter</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-pepper-hot"/></svg> Flask</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-node-js"/></svg> Node.js</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-server"/></svg> Express.js</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-exchange-alt"/></svg> RESTful APIs</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-bolt"/></svg> Server-Sent Events (SSE)</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-chart-bar"/></svg> Chart.js</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-css3-alt"/></svg> TailwindCSS</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-cubes"/></svg> Provider State Mgmt</span>
                     </div>
                 </div>
 
                 <!-- 4. Databases & Cloud Platforms -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-database"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg></div>
                         <h3>Databases &amp; Cloud</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
-                        <span class="skill-tag"><i class="fas fa-leaf"></i> MongoDB Atlas</span>
-                        <span class="skill-tag"><i class="fas fa-server"></i> SQLite</span>
-                        <span class="skill-tag"><i class="fab fa-docker"></i> Docker</span>
-                        <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
-                        <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
-                        <span class="skill-tag"><i class="fas fa-cloud"></i> Netlify</span>
-                        <span class="skill-tag"><i class="fas fa-globe"></i> Render</span>
-                        <span class="skill-tag"><i class="fab fa-linux"></i> Linux Shell</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg> MySQL</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-leaf"/></svg> MongoDB Atlas</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-server"/></svg> SQLite</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-docker"/></svg> Docker</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-git-alt"/></svg> Git</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> GitHub</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-cloud"/></svg> Netlify</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-globe"/></svg> Render</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-linux"/></svg> Linux Shell</span>
                     </div>
                 </div>
 
                 <!-- 5. CS Fundamentals & Systems -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-sitemap"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-sitemap"/></svg></div>
                         <h3>CS Fundamentals</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fas fa-project-diagram"></i> Data Structures</span>
-                        <span class="skill-tag"><i class="fas fa-cogs"></i> Algorithms</span>
-                        <span class="skill-tag"><i class="fas fa-cube"></i> Object-Oriented (OOP)</span>
-                        <span class="skill-tag"><i class="fas fa-database"></i> DBMS Architecture</span>
-                        <span class="skill-tag"><i class="fas fa-microchip"></i> Operating Systems</span>
-                        <span class="skill-tag"><i class="fas fa-lightbulb"></i> Problem Solving</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-project-diagram"/></svg> Data Structures</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-cogs"/></svg> Algorithms</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-cube"/></svg> Object-Oriented (OOP)</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-database"/></svg> DBMS Architecture</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-microchip"/></svg> Operating Systems</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-lightbulb"/></svg> Problem Solving</span>
                     </div>
                 </div>
 
                 <!-- 6. Security & Engineering Practices -->
                 <div class="skill-category animate-on-scroll">
                     <div class="category-header">
-                        <div class="category-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="category-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-shield-alt"/></svg></div>
                         <h3>Security &amp; Engineering</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag"><i class="fas fa-user-shield"></i> Security Assessment (C-DAC)</span>
-                        <span class="skill-tag"><i class="fas fa-plug"></i> Model Context Protocol (MCP)</span>
-                        <span class="skill-tag"><i class="fas fa-bug"></i> Vulnerability Auditing</span>
-                        <span class="skill-tag"><i class="fas fa-infinity"></i> CI/CD Pipelines</span>
-                        <span class="skill-tag"><i class="fas fa-vial"></i> Unit Testing &amp; Debugging</span>
-                        <span class="skill-tag"><i class="fas fa-tasks"></i> Agile &amp; Scrum</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-user-shield"/></svg> Security Assessment (C-DAC)</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-plug"/></svg> Model Context Protocol (MCP)</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-bug"/></svg> Vulnerability Auditing</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-infinity"/></svg> CI/CD Pipelines</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-vial"/></svg> Unit Testing &amp; Debugging</span>
+                        <span class="skill-tag"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-tasks"/></svg> Agile &amp; Scrum</span>
                     </div>
                 </div>
             </div>
@@ -792,9 +782,9 @@
                 <!-- ClaimTrackr — FEATURED TEAM PROJECT -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/claimtrackr.jpg"
+                        <picture><source type="image/webp" srcset="assets/claimtrackr-600.webp"><img src="assets/claimtrackr.jpg"
                             alt="ClaimTrackr - AI-Powered Automated Insurance Claims Processing System by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Python</span>
@@ -805,15 +795,15 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3>ClaimTrackr <span style="font-size:0.65em;font-weight:500;color:var(--accent-primary);vertical-align:middle;"> &#10022; Team Project</span></h3>
+                        <h3>ClaimTrackr <span class="project-team-tag"> &#10022; Team Project</span></h3>
                         <p>AI-powered automated insurance claims adjudication system built by a team of 4. Reduces claim review latency by &gt;99% (14 days to under 15s) via LangChain RAG, OCR, and sqlite-vec fraud detection.</p>
                         <div class="project-stack-inline">
                             <span>Python</span><span>Flask</span><span>LangChain</span><span>Ollama</span><span>FAISS</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/md-rounaq-ali/AI-Powered-Automated-Insurance-Claims-Processing-System"
-                                target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="/projects/claimtrackr/" class="project-link"><i class="fas fa-file-alt"></i> Case Study</a>
+                                target="_blank" rel="noopener" class="project-link" aria-label="Code — ClaimTrackr GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
+                            <a href="/projects/claimtrackr/" class="project-link" aria-label="Case Study — ClaimTrackr architecture"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg> Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -821,9 +811,9 @@
                 <!-- NexBrief -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/nexbrief-v2.jpg"
+                        <picture><source type="image/webp" srcset="assets/nexbrief-v2-600.webp"><img src="assets/nexbrief-v2.jpg"
                             alt="NexBrief - Automated Daily IT Intelligence Newsletter Platform by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Node.js</span>
@@ -841,12 +831,11 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/md-rounaq-ali/nexbrief-daily-it-intelligence-platform"
-                                target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
-                            <a href="https://nexbrief-news.onrender.com/" target="_blank" rel="noopener" class="project-link"><i
-                                    class="fas fa-external-link-alt"></i> Live</a>
-                            <a href="/projects/nexbrief/" class="project-link"><i class="fas fa-file-alt"></i> Case Study</a>
+                                target="_blank" rel="noopener" class="project-link" aria-label="Code — NexBrief GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
+                            <a href="https://nexbrief-news.onrender.com/" target="_blank" rel="noopener" class="project-link" aria-label="Live — NexBrief platform deployment"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-external-link-alt"/></svg> Live</a>
+                            <a href="/projects/nexbrief/" class="project-link" aria-label="Case Study — NexBrief architecture"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg> Case Study</a>
                             <a href="https://dev.to/mdrounaqali/how-i-built-nexbrief-an-automated-daily-it-newsletter-platform-for-engineering-students-3b57"
-                                target="_blank" rel="noopener" class="project-link"><i class="fab fa-dev"></i> Article</a>
+                                target="_blank" rel="noopener" class="project-link" aria-label="Article — How I Built NexBrief on DEV Community"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg> Article</a>
                         </div>
                     </div>
                 </div>
@@ -854,9 +843,9 @@
                 <!-- VoxCalc -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/voxcalc.jpg"
+                        <picture><source type="image/webp" srcset="assets/voxcalc-600.webp"><img src="assets/voxcalc.jpg"
                             alt="VoxCalc - AI-Powered Flutter computational suite with Google ML Kit OCR and voice NLP by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Flutter</span>
@@ -872,13 +861,11 @@
                             <span>Flutter</span><span>Dart</span><span>ML Kit OCR</span><span>Provider</span><span>Hive</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/md-rounaq-ali/VoxCalc" target="_blank" rel="noopener" class="project-link"><i
-                                    class="fab fa-github"></i> Code</a>
-                            <a href="https://md-rounaq-ali.github.io/VoxCalc/" target="_blank" rel="noopener" class="project-link"><i
-                                    class="fas fa-play"></i> Demo</a>
-                            <a href="/projects/voxcalc/" class="project-link"><i class="fas fa-file-alt"></i> Case Study</a>
+                            <a href="https://github.com/md-rounaq-ali/VoxCalc" target="_blank" rel="noopener" class="project-link" aria-label="Code — VoxCalc GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
+                            <a href="https://md-rounaq-ali.github.io/VoxCalc/" target="_blank" rel="noopener" class="project-link" aria-label="Demo — VoxCalc Flutter live demo"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-play"/></svg> Demo</a>
+                            <a href="/projects/voxcalc/" class="project-link" aria-label="Case Study — VoxCalc architecture"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg> Case Study</a>
                             <a href="https://dev.to/mdrounaqali/how-i-built-voxcalc-an-ai-inspired-next-gen-calculator-with-flutter-google-ml-kit-voice-nlp-34kb"
-                                target="_blank" rel="noopener" class="project-link"><i class="fab fa-dev"></i> Article</a>
+                                target="_blank" rel="noopener" class="project-link" aria-label="Article — How I Built VoxCalc on DEV Community"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg> Article</a>
                         </div>
                     </div>
                 </div>
@@ -886,9 +873,9 @@
                 <!-- FinTrack -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/fintrack.png"
+                        <picture><source type="image/webp" srcset="assets/fintrack-600.webp"><img src="assets/fintrack.png"
                             alt="FinTrack - Python Flask MySQL personal finance tracker web app built by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Python</span>
@@ -906,10 +893,10 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/md-rounaq-ali/personal-finance-tracker" target="_blank" rel="noopener"
-                                class="project-link"><i class="fab fa-github"></i> Code</a>
+                                class="project-link" aria-label="Code — FinTrack GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
                             <a href="https://personal-finance-tracker-l1n2.onrender.com/" target="_blank" rel="noopener"
-                                class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
-                            <a href="/projects/fintrack/" class="project-link"><i class="fas fa-file-alt"></i> Case Study</a>
+                                class="project-link" aria-label="Live — FinTrack platform deployment"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-external-link-alt"/></svg> Live</a>
+                            <a href="/projects/fintrack/" class="project-link" aria-label="Case Study — FinTrack architecture"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-alt"/></svg> Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -917,9 +904,9 @@
                 <!-- Block Crush -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/block-crush.jpg"
+                        <picture><source type="image/webp" srcset="assets/block-crush-600.webp"><img src="assets/block-crush.jpg"
                             alt="Block Crush - Flutter mobile puzzle game achieving 60+ FPS, built by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Flutter</span>
@@ -936,9 +923,9 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/md-rounaq-ali/block-crush-game" target="_blank" rel="noopener"
-                                class="project-link"><i class="fab fa-github"></i> Code</a>
+                                class="project-link" aria-label="Code — Block Crush GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
                             <a href="https://md-rounaq-ali.github.io/block-crush-game/" target="_blank" rel="noopener"
-                                class="project-link"><i class="fas fa-play"></i> Demo</a>
+                                class="project-link" aria-label="Demo — Block Crush live web game"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-play"/></svg> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -946,9 +933,9 @@
                 <!-- Weather Intel -->
                 <div class="project-card glass-card animate-on-scroll">
                     <div class="project-image parallax-wrap">
-                        <img src="assets/weather-v2.jpg"
+                        <picture><source type="image/webp" srcset="assets/weather-v2-600.webp"><img src="assets/weather-v2.jpg"
                             alt="Weather Intel - Flutter real-time weather app with REST API integration by Md Rounaq Ali"
-                            class="p-img parallax-img" loading="lazy" width="600" height="400">
+                            class="p-img parallax-img" loading="lazy" width="600" height="400" decoding="async"></picture>
                         <div class="project-overlay">
                             <div class="project-tech">
                                 <span>Flutter</span>
@@ -965,9 +952,9 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/md-rounaq-ali/weather-app" target="_blank" rel="noopener"
-                                class="project-link"><i class="fab fa-github"></i> Code</a>
+                                class="project-link" aria-label="Code — Weather Intel GitHub repository"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg> Code</a>
                             <a href="https://md-rounaq-ali.github.io/weather-app/" target="_blank" rel="noopener"
-                                class="project-link"><i class="fas fa-play"></i> Demo</a>
+                                class="project-link" aria-label="Demo — Weather Intel live web app"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-play"/></svg> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -988,12 +975,12 @@
                 <!-- Achievement 1: 1st Prize Malla Reddy HackathonZ -->
                 <div class="achievement-card glass-card animate-on-scroll">
                     <div class="achievement-top">
-                        <div class="achievement-icon gold"><i class="fas fa-trophy"></i></div>
+                        <div class="achievement-icon gold"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-trophy"/></svg></div>
                         <span class="achievement-pill gold-pill">1st Prize &middot; Web Development</span>
                     </div>
                     <h3 class="achievement-title"><a href="/achievements/hackathonz-2026-1st-prize/" class="achievement-title-link">1st Prize, Web Development &mdash; HackathonZ 2026</a></h3>
-                    <p class="achievement-sub"><i class="fas fa-university"></i> Malla Reddy University &middot; Hyderabad</p>
-                    <p class="achievement-date"><i class="far fa-calendar-alt"></i> July 17&ndash;18, 2026</p>
+                    <p class="achievement-sub"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-university"/></svg> Malla Reddy University &middot; Hyderabad</p>
+                    <p class="achievement-date"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#far-calendar-alt"/></svg> July 17&ndash;18, 2026</p>
                     <p class="achievement-desc">
                         Clinched <strong>1st Prize in Web Development</strong> at a national-level 24-hour hackathon with team Kernel Knights (5 members). Built <strong>TruthLens AI</strong> &mdash; an automated media transparency and narrative verification platform that aggregates multi-source news coverage, extracts core facts, and detects media framing and bias.
                     </p>
@@ -1003,21 +990,21 @@
                         <span>TruthLens AI</span>
                         <span>NLP &amp; Bias Detection</span>
                     </div>
-                    <a href="/achievements/hackathonz-2026-1st-prize/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                    <a href="/achievements/hackathonz-2026-1st-prize/" class="case-study-btn">
                         <span>HackathonZ 2026 Case Study</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </div>
 
                 <!-- Achievement 2: 6th of 260+ teams LaunchPadX SNIST -->
                 <div class="achievement-card glass-card animate-on-scroll">
                     <div class="achievement-top">
-                        <div class="achievement-icon cyan"><i class="fas fa-medal"></i></div>
+                        <div class="achievement-icon cyan"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-medal"/></svg></div>
                         <span class="achievement-pill cyan-pill">6th of 260+ Teams (Top 2.3%)</span>
                     </div>
                     <h3 class="achievement-title"><a href="/achievements/launchpadx-snist-6th-rank/" class="achievement-title-link">SNIST Hackathon 6th Rank &mdash; LaunchPadX 2026</a></h3>
-                    <p class="achievement-sub"><i class="fas fa-university"></i> SNIST &middot; in collaboration with VetriaAI</p>
-                    <p class="achievement-date"><i class="far fa-calendar-alt"></i> August 22&ndash;23, 2026</p>
+                    <p class="achievement-sub"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-university"/></svg> SNIST &middot; in collaboration with VetriaAI</p>
+                    <p class="achievement-date"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#far-calendar-alt"/></svg> August 22&ndash;23, 2026</p>
                     <p class="achievement-desc">
                         Placed <strong>6th out of 260+ teams and 1,200+ participants</strong> nationwide with team Kernel Knights. Engineered <strong>Life Admin AI</strong> &mdash; an autonomous AI agent leveraging the Model Context Protocol (MCP) to execute multi-app actions across daily workflows (email, calendars, task managers) instead of passive text recommendations.
                     </p>
@@ -1027,21 +1014,21 @@
                         <span>Life Admin AI</span>
                         <span>Model Context Protocol (MCP)</span>
                     </div>
-                    <a href="/achievements/launchpadx-snist-6th-rank/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                    <a href="/achievements/launchpadx-snist-6th-rank/" class="case-study-btn">
                         <span>LaunchPadX 2026 Case Study</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </div>
 
                 <!-- Achievement 3: C-DAC BOSS OS Bug Bounty -->
                 <div class="achievement-card glass-card animate-on-scroll">
                     <div class="achievement-top">
-                        <div class="achievement-icon shield-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="achievement-icon shield-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-shield-alt"/></svg></div>
                         <span class="achievement-pill shield-pill">National Security Assessment</span>
                     </div>
                     <h3 class="achievement-title"><a href="/achievements/cdac-boss-os-bug-bounty/" class="achievement-title-link">C-DAC BOSS OS Bug Bounty Challenge 2026</a></h3>
-                    <p class="achievement-sub"><i class="fas fa-shield-virus"></i> Centre for Development of Advanced Computing (C-DAC)</p>
-                    <p class="achievement-date"><i class="far fa-calendar-alt"></i> July 7&ndash;8, 2026</p>
+                    <p class="achievement-sub"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-shield-virus"/></svg> Centre for Development of Advanced Computing (C-DAC)</p>
+                    <p class="achievement-date"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#far-calendar-alt"/></svg> July 7&ndash;8, 2026</p>
                     <p class="achievement-desc">
                         Participated in a <strong>PAN-India 36-hour authorized OS security assessment</strong> of BOSS OS (Bharat Operating System Solutions), India's indigenous operating system. Team Kernel Knights submitted <strong>11 vulnerability findings, all evaluated</strong> by the C-DAC jury across authentication, package management, kernel, and desktop layers.
                     </p>
@@ -1051,21 +1038,21 @@
                         <span>Kernel &amp; OS Security</span>
                         <span>C-DAC Jury Review</span>
                     </div>
-                    <a href="/achievements/cdac-boss-os-bug-bounty/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                    <a href="/achievements/cdac-boss-os-bug-bounty/" class="case-study-btn">
                         <span>C-DAC Security Assessment</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </div>
 
                 <!-- Achievement 4: MSME Idea Hackathon -->
                 <div class="achievement-card glass-card animate-on-scroll">
                     <div class="achievement-top">
-                        <div class="achievement-icon purple"><i class="fas fa-lightbulb"></i></div>
+                        <div class="achievement-icon purple"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-lightbulb"/></svg></div>
                         <span class="achievement-pill purple-pill">Stage 2 National Shortlist</span>
                     </div>
                     <h3 class="achievement-title"><a href="/achievements/msme-idea-hackathon/" class="achievement-title-link">MSME Idea Hackathon &mdash; Stage 2 Shortlist</a></h3>
-                    <p class="achievement-sub"><i class="fas fa-landmark"></i> Ministry of MSME &middot; Government of India</p>
-                    <p class="achievement-date"><i class="far fa-calendar-alt"></i> August 2026</p>
+                    <p class="achievement-sub"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-landmark"/></svg> Ministry of MSME &middot; Government of India</p>
+                    <p class="achievement-date"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#far-calendar-alt"/></svg> August 2026</p>
                     <p class="achievement-desc">
                         Innovation proposal selected for the <strong>Stage 2 national shortlist</strong> under the Ministry of Micro, Small &amp; Medium Enterprises incubation grant scheme, evaluating scalable technology solutions against nationwide student and startup applicants.
                     </p>
@@ -1075,9 +1062,9 @@
                         <span>Govt of India</span>
                         <span>Incubation Evaluation</span>
                     </div>
-                    <a href="/achievements/msme-idea-hackathon/" class="case-study-btn" style="display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:0.85rem; font-weight:600; color:var(--accent-secondary); text-decoration:none;">
+                    <a href="/achievements/msme-idea-hackathon/" class="case-study-btn">
                         <span>MSME Idea Hackathon Details</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </div>
             </div>
@@ -1095,40 +1082,40 @@
             <div class="writing-grid">
                 <article class="writing-card glass-card animate-on-scroll">
                     <div class="writing-meta">
-                        <span class="writing-platform"><i class="fab fa-dev"></i> DEV Community</span>
+                        <span class="writing-platform"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg> DEV Community</span>
                         <span class="writing-date">Jun 2026</span>
                     </div>
                     <h3>How I Built NexBrief: An Automated Daily IT Newsletter Platform for Engineering Students</h3>
                     <p>Deep dive into architecting scheduled news ingestion, Gemini AI summarization, 6-digit OTP verification, and Web Push PWA delivery with Node.js and MongoDB.</p>
                     <a href="https://dev.to/mdrounaqali/how-i-built-nexbrief-an-automated-daily-it-newsletter-platform-for-engineering-students-3b57"
                         target="_blank" rel="noopener" class="project-link">
-                        <span>Read Article on DEV</span> <i class="fas fa-arrow-right"></i>
+                        <span>Read Article on DEV</span> <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </article>
 
                 <article class="writing-card glass-card animate-on-scroll">
                     <div class="writing-meta">
-                        <span class="writing-platform"><i class="fab fa-dev"></i> DEV Community</span>
+                        <span class="writing-platform"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg> DEV Community</span>
                         <span class="writing-date">May 2026</span>
                     </div>
                     <h3>How I Built VoxCalc &mdash; An AI-Inspired Next-Gen Calculator with Flutter, Google ML Kit &amp; Voice NLP</h3>
                     <p>Engineering Clean Architecture in Flutter with on-device Google ML Kit OCR scanning (95% accuracy), voice mathematical expression parsing, and interactive 2D graphing.</p>
                     <a href="https://dev.to/mdrounaqali/how-i-built-voxcalc-an-ai-inspired-next-gen-calculator-with-flutter-google-ml-kit-voice-nlp-34kb"
                         target="_blank" rel="noopener" class="project-link">
-                        <span>Read Article on DEV</span> <i class="fas fa-arrow-right"></i>
+                        <span>Read Article on DEV</span> <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </article>
 
                 <article class="writing-card glass-card animate-on-scroll">
                     <div class="writing-meta">
-                        <span class="writing-platform"><i class="fas fa-pen-nib"></i> Hashnode</span>
+                        <span class="writing-platform"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-pen-nib"/></svg> Hashnode</span>
                         <span class="writing-date">May 2026</span>
                     </div>
                     <h3>VoxCalc &mdash; Flutter AI Calculator System Design &amp; Architecture</h3>
                     <p>Technical walkthrough on Hashnode covering GetIt dependency injection, offline Hive persistence with PDF/CSV export, and live 156-currency conversion telemetry.</p>
                     <a href="https://md-rounaq-ali.hashnode.dev/voxcalc-flutter-ai-calculator"
                         target="_blank" rel="noopener" class="project-link">
-                        <span>Read on Hashnode</span> <i class="fas fa-arrow-right"></i>
+                        <span>Read on Hashnode</span> <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-arrow-right"/></svg>
                     </a>
                 </article>
             </div>
@@ -1140,16 +1127,16 @@
                 </div>
                 <div class="writing-profiles-links">
                     <a href="https://dev.to/mdrounaqali" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fab fa-dev"></i><span>dev.to/mdrounaqali</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg><span>dev.to/mdrounaqali</span>
                     </a>
                     <a href="https://md-rounaq-ali.hashnode.dev/" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fas fa-pen-nib"></i><span>md-rounaq-ali.hashnode.dev</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-pen-nib"/></svg><span>md-rounaq-ali.hashnode.dev</span>
                     </a>
                     <a href="https://github.com/md-rounaq-ali" target="_blank" rel="me noopener" class="hero-social-chip">
-                        <i class="fab fa-github"></i><span>github.com/md-rounaq-ali</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg><span>github.com/md-rounaq-ali</span>
                     </a>
                     <a href="/profiles/" class="hero-social-chip">
-                        <i class="fas fa-compass"></i><span>All Profiles &amp; Repos</span>
+                        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-compass"/></svg><span>All Profiles &amp; Repos</span>
                     </a>
                 </div>
             </div>
@@ -1168,53 +1155,53 @@
                 <!-- Cert 1: Java Software Developer — Infosys Foundation & ICT Academy (Most Recent) -->
                 <div class="cert-card glass-card animate-on-scroll">
                     <div class="cert-badge cert-badge-logo cert-badge-contain">
-                        <img src="assets/Infosys-logo.png" alt="Infosys Foundation Logo">
+                        <picture><source type="image/webp" srcset="assets/Infosys-logo-160.webp 160w, assets/Infosys-logo-280.webp 280w" sizes="84px"><img src="assets/Infosys-logo.png" alt="Infosys Foundation Logo" width="140" height="70" loading="lazy" decoding="async"></picture>
                     </div>
                     <h3>Java Software Developer</h3>
-                    <p class="cert-issuer"><i class="fas fa-building"></i> Infosys &mdash; ICT Academy</p>
+                    <p class="cert-issuer"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-building"/></svg> Infosys &mdash; ICT Academy</p>
                     <p class="cert-date">Issued: December 2026</p>
                     <p class="cert-id">ID: G-2026-G6417-0011</p>
                     <a href="assets/JAVA_SOFTWARE_DEVELOPER_CERTIFICATE.pdf"
-                        target="_blank" rel="noopener" class="cert-link"><i class="fas fa-file-pdf"></i> View
+                        target="_blank" rel="noopener" class="cert-link" aria-label="View Certificate — Infosys Java Software Developer PDF"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg> View
                         Certificate</a>
                 </div>
                 <!-- Cert 2: Programming in Java -->
                 <div class="cert-card glass-card animate-on-scroll">
                     <div class="cert-badge cert-badge-logo">
-                        <img src="assets/nptel-logo.png" alt="NPTEL Logo">
+                        <picture><source type="image/webp" srcset="assets/nptel-logo-140.webp"><img src="assets/nptel-logo.png" alt="NPTEL Logo" width="68" height="68" loading="lazy" decoding="async"></picture>
                     </div>
                     <h3>Programming in Java</h3>
-                    <p class="cert-issuer"><i class="fas fa-building"></i> NPTEL &mdash; IIT Kharagpur</p>
+                    <p class="cert-issuer"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-building"/></svg> NPTEL &mdash; IIT Kharagpur</p>
                     <p class="cert-date">Issued: October 2026</p>
                     <p class="cert-id">ID: NPTEL26CS153S1268107543</p>
                     <a href="assets/PROGRAMMING_IN_JAVA-NPTEL.pdf"
-                        target="_blank" rel="noopener" class="cert-link"><i class="fas fa-file-pdf"></i> View
+                        target="_blank" rel="noopener" class="cert-link" aria-label="View Certificate — NPTEL Programming in Java PDF"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg> View
                         Certificate</a>
                 </div>
                 <!-- Cert 3: Python for Data Science -->
                 <div class="cert-card glass-card animate-on-scroll">
                     <div class="cert-badge cert-badge-logo">
-                        <img src="assets/nptel-logo.png" alt="NPTEL Logo">
+                        <picture><source type="image/webp" srcset="assets/nptel-logo-140.webp"><img src="assets/nptel-logo.png" alt="NPTEL Logo" width="68" height="68" loading="lazy" decoding="async"></picture>
                     </div>
                     <h3>Python for Data Science</h3>
-                    <p class="cert-issuer"><i class="fas fa-building"></i> NPTEL &mdash; IIT Madras</p>
+                    <p class="cert-issuer"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-building"/></svg> NPTEL &mdash; IIT Madras</p>
                     <p class="cert-date">Issued: February 2026</p>
                     <p class="cert-id">ID: NPTEL26CS80S357303782</p>
                     <a href="assets/PYTHON_FOR_DATA_SCIENCE-NPTEL.pdf"
-                        target="_blank" rel="noopener" class="cert-link"><i class="fas fa-file-pdf"></i> View
+                        target="_blank" rel="noopener" class="cert-link" aria-label="View Certificate — NPTEL Python for Data Science PDF"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg> View
                         Certificate</a>
                 </div>
                 <!-- Cert 4: Data Base Management System -->
                 <div class="cert-card glass-card animate-on-scroll">
                     <div class="cert-badge cert-badge-logo">
-                        <img src="assets/nptel-logo.png" alt="NPTEL Logo">
+                        <picture><source type="image/webp" srcset="assets/nptel-logo-140.webp"><img src="assets/nptel-logo.png" alt="NPTEL Logo" width="68" height="68" loading="lazy" decoding="async"></picture>
                     </div>
                     <h3>Data Base Management System</h3>
-                    <p class="cert-issuer"><i class="fas fa-building"></i> NPTEL &mdash; IIT Kharagpur</p>
+                    <p class="cert-issuer"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-building"/></svg> NPTEL &mdash; IIT Kharagpur</p>
                     <p class="cert-date">Issued: September 2025</p>
                     <p class="cert-id">ID: NPTEL25CS145S537001497</p>
                     <a href="assets/DATABASE_MANAGEMENT_SYSTEM-NPTEL.pdf"
-                        target="_blank" rel="noopener" class="cert-link"><i class="fas fa-file-pdf"></i> View
+                        target="_blank" rel="noopener" class="cert-link" aria-label="View Certificate — NPTEL DBMS Top 2% India PDF"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg> View
                         Certificate</a>
                 </div>
 
@@ -1238,7 +1225,7 @@
                     <div class="contact-links">
                         <a href="https://www.linkedin.com/in/md-rounaq-ali/" target="_blank" rel="noopener"
                             class="contact-link-item" id="contactLinkedin">
-                            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="contact-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-linkedin-in"/></svg></div>
                             <div>
                                 <span class="contact-label">LinkedIn</span>
                                 <span class="contact-value">Md Rounaq Ali</span>
@@ -1247,8 +1234,8 @@
 
                         <a href="https://wa.me/919030059421" target="_blank" rel="noopener" class="contact-link-item"
                             id="contactWhatsapp">
-                            <div class="contact-icon" style="background: rgba(37,211,102,0.12); color: #25d366;">
-                                <i class="fab fa-whatsapp"></i>
+                            <div class="contact-icon whatsapp-icon">
+                                <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-whatsapp"/></svg>
                             </div>
                             <div>
                                 <span class="contact-label">WhatsApp</span>
@@ -1256,28 +1243,26 @@
                             </div>
                         </a>
 
-                        <div class="contact-link-item" id="contactEmail" style="cursor: pointer;"
-                            onclick="copyToClipboard('md.rounaqali@gmail.com', this)">
-                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-link-item contact-link-copy" id="contactEmail" role="button" tabindex="0"
+                            data-copy="md.rounaqali@gmail.com" aria-label="Copy email address md.rounaqali@gmail.com">
+                            <div class="contact-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-envelope"/></svg></div>
                             <div class="contact-meta">
-                                <span class="contact-label">Email <i class="far fa-copy"
-                                        style="font-size: 0.7rem; margin-left: 5px;"></i></span>
+                                <span class="contact-label">Email <svg class="svg-icon copy-badge-icon" aria-hidden="true"><use href="/assets/icons.svg#far-copy"/></svg></span>
                                 <span class="contact-value">md.rounaqali@gmail.com</span>
                             </div>
                         </div>
 
-                        <div class="contact-link-item" id="contactPhone" style="cursor: pointer;"
-                            onclick="copyToClipboard('+919030059421', this)">
-                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-link-item contact-link-copy" id="contactPhone" role="button" tabindex="0"
+                            data-copy="+919030059421" aria-label="Copy phone number +91 9030059421">
+                            <div class="contact-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-phone"/></svg></div>
                             <div class="contact-meta">
-                                <span class="contact-label">Phone <i class="far fa-copy"
-                                        style="font-size: 0.7rem; margin-left: 5px;"></i></span>
+                                <span class="contact-label">Phone <svg class="svg-icon copy-badge-icon" aria-hidden="true"><use href="/assets/icons.svg#far-copy"/></svg></span>
                                 <span class="contact-value">+91 9030059421</span>
                             </div>
                         </div>
 
                         <div class="contact-link-item" id="contactLocation">
-                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-map-marker-alt"/></svg></div>
                             <div>
                                 <span class="contact-label">Location</span>
                                 <span class="contact-value">Hyderabad, Telangana, India</span>
@@ -1309,7 +1294,7 @@
                         </div>
                         <button type="submit" class="btn btn-primary btn-full" id="formSubmitBtn">
                             <span>Send Message</span>
-                            <i class="fas fa-paper-plane"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-paper-plane"/></svg>
                         </button>
                     </form>
                 </div>
@@ -1368,15 +1353,15 @@
                     <div class="footer-contact-details">
                         <div class="footer-contact-name">Mohammed Rounaq Ali</div>
                         <p class="footer-contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-map-marker-alt"/></svg>
                             <span>Hyderabad, Telangana, India</span>
                         </p>
                         <p class="footer-contact-item">
-                            <i class="fas fa-phone-alt"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-phone-alt"/></svg>
                             <a href="tel:+919030059421">+91 9030059421</a>
                         </p>
                         <p class="footer-contact-item">
-                            <i class="fas fa-envelope"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-envelope"/></svg>
                             <a href="mailto:md.rounaqali@gmail.com">md.rounaqali@gmail.com</a>
                         </p>
                     </div>
@@ -1387,31 +1372,31 @@
                     <h4 class="footer-col-header">FOLLOW ME</h4>
                     <div class="footer-social-row">
                         <a href="https://github.com/md-rounaq-ali" target="_blank" rel="me noopener" aria-label="GitHub" title="GitHub">
-                            <i class="fab fa-github"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-github"/></svg>
                         </a>
                         <a href="https://www.linkedin.com/in/md-rounaq-ali/" target="_blank" rel="me noopener" aria-label="LinkedIn" title="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-linkedin-in"/></svg>
                         </a>
                         <a href="https://dev.to/mdrounaqali" target="_blank" rel="me noopener" aria-label="DEV Community" title="DEV Community">
-                            <i class="fab fa-dev"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-dev"/></svg>
                         </a>
                         <a href="https://md-rounaq-ali.hashnode.dev/" target="_blank" rel="me noopener" aria-label="Hashnode" title="Hashnode">
-                            <i class="fas fa-pen-nib"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-pen-nib"/></svg>
                         </a>
                         <a href="https://wa.me/919030059421" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-whatsapp"/></svg>
                         </a>
                         <a href="mailto:md.rounaqali@gmail.com?subject=Hello%20Rounaq!&amp;body=Hi%20Md%20Rounaq%20Ali%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect.%0A%0A" target="_blank" rel="noopener" aria-label="Email" title="Email">
-                            <i class="fas fa-envelope"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-envelope"/></svg>
                         </a>
                         <a href="https://www.instagram.com/tabras._.07x2/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-                            <i class="fab fa-instagram"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-instagram"/></svg>
                         </a>
                         <a href="https://www.snapchat.com/add/tabras_2006" target="_blank" rel="noopener" aria-label="Snapchat" title="Snapchat">
-                            <i class="fab fa-snapchat-ghost"></i>
+                            <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fab-snapchat-ghost"/></svg>
                         </a>
                     </div>
-                    <a href="#hero" class="footer-back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;">
+                    <a href="#hero" class="footer-back-to-top">
                         Back to top &uarr;
                     </a>
                 </div>
@@ -1449,14 +1434,14 @@
             </div>
             <div class="thankyou-icon-wrap">
                 <div class="thankyou-ring"></div>
-                <div class="thankyou-icon"><i class="fas fa-check"></i></div>
+                <div class="thankyou-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-check"/></svg></div>
             </div>
             <h2 class="ty-title">Message Sent</h2>
             <p class="ty-sub">Thank you for reaching out,<br><strong id="senderName">there</strong></p>
             <p class="ty-body">I've received your message and will get back to you as soon as possible. Stay tuned</p>
             <div class="ty-divider"></div>
             <button class="btn btn-primary ty-btn" id="thankyouClose">
-                <i class="fas fa-home"></i>
+                <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-home"/></svg>
                 <span>Back to Portfolio</span>
             </button>
         </div>
@@ -1464,16 +1449,14 @@
 
     <!-- Floating Action Button (Resume) -->
     <a href="assets/resume.html" target="_blank" class="fab-resume" id="fabResume" title="Download Resume">
-        <div class="fab-icon"><i class="fas fa-file-pdf"></i></div>
+        <div class="fab-icon"><svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-file-pdf"/></svg></div>
         <span class="fab-text">Resume</span>
     </a>
 
     <!-- Back to Top Button -->
     <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
-        <i class="fas fa-chevron-up"></i>
+        <svg class="svg-icon" aria-hidden="true"><use href="/assets/icons.svg#fas-chevron-up"/></svg>
     </button>
-
-    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script defer src="script.js"></script>
 </body>
 
